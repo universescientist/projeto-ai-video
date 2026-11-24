@@ -1,0 +1,14 @@
+.ref-main { max-width: 900px; padding-top: 28px; }
+.ref-intro { margin: 0 0 20px; }
+.ref-intro h1 { font-size: clamp(25px,4vw,36px); letter-spacing: -.8px; margin: 10px 0 6px; }
+.ref-intro .ajuda { max-width: 680px; }
+.ref-files { display: grid; grid-template-columns: repeat(auto-fill,minmax(150px,1fr)); gap: 10px; margin: 12px 0; }
+.ref-file { position: relative; min-width: 0; background: var(--bg); border: 1px solid var(--borda); border-radius: 12px; overflow: hidden; }
+.ref-file video { width: 100%; aspect-ratio: 9/12; object-fit: contain; display: block; background: #111; }
+.ref-file .ref-file-meta { padding: 8px; font-size: 12px; overflow-wrap: anywhere; }
+.ref-file .tirar { position: absolute; top: 7px; right: 7px; }
+.ref-estimate { padding: 12px; background: var(--bg); border-radius: 10px; margin: 12px 0; font-weight: 600; }
+.ref-result-video { width: min(100%,420px); max-height: 70vh; background: #000; border-radius: 12px; display: block; margin: 12px auto; }
+.ref-result-head { display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; }
+.ref-result-log { color:var(--suave); font-size:13px; white-space:pre-wrap; }
+@media(max-width:650px) { .ref-main { padding-left:16px; padding-right:16px; } }

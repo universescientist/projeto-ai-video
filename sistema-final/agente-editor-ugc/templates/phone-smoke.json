@@ -1,0 +1,14 @@
+{
+  "width": 360,
+  "height": 640,
+  "fps": 24,
+  "duration": 1.8,
+  "entranceSeconds": 0.55,
+  "floatAmplitude": 2,
+  "motionScaleDelta": 0.022,
+  "tiltStart": -0.08,
+  "highlightRegions": false,
+  "background": "#0c1122",
+  "tint1": "#33bfb9",
+  "tint2": "#9875ff"
+}

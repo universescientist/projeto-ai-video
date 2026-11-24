@@ -1,0 +1,14 @@
+{
+  "width": 360,
+  "height": 640,
+  "fps": 24,
+  "duration": 1.6,
+  "entry": "scale",
+  "entryDuration": 0.45,
+  "imageSize": 0.74,
+  "floatAmplitude": 4,
+  "tiltDegrees": -2,
+  "zoomEnd": 1.02,
+  "background": "#121b30",
+  "accent": "#35a3b6"
+}

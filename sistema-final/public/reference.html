@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reference-to-Video · Gravei</title>
+  <link rel="stylesheet" href="app.css?v=8">
+  <link rel="stylesheet" href="reference.css?v=1">
+</head>
+<body>
+  <header class="topo">
+    <div class="marca"><span class="rec"></span><strong>Gravei</strong><span class="slogan">Reference-to-Video</span></div>
+    <a class="botao-sec" href="/">← Voltar ao Gravei</a>
+  </header>
+  <main class="ref-main">
+    <div class="ref-intro"><span class="tag">GEMINI OMNI FLASH 1.2</span><h1>Crie um vídeo usando referências</h1><p class="ajuda">Envie até 3 vídeos curtos. A IA usa as referências como orientação e cria um vídeo novo a partir da sua instrução.</p></div>
+    <section class="cartao">
+      <div class="passo"><span class="num">1</span><h2>Vídeos de referência</h2><span class="ajuda direita" id="ref-count">0/3</span></div>
+      <p class="ajuda">MP4, MOV ou WEBM · até 15 segundos por vídeo · máximo de 55 MB por arquivo. Para máxima compatibilidade, prefira MP4.</p>
+      <div id="ref-files" class="ref-files"></div>
+      <input id="ref-input" type="file" accept="video/mp4,video/quicktime,video/webm,.mp4,.mov,.webm" multiple hidden>
+      <button id="ref-add" class="botao-sec">+ Adicionar vídeo</button><p id="ref-upload-status" class="ajuda" aria-live="polite"></p>
+    </section>
+    <section class="cartao">
+      <div class="passo"><span class="num">2</span><h2>Instrução</h2></div>
+      <label>Descreva o vídeo que deseja criar<textarea id="ref-prompt" rows="6" placeholder="Ex.: Use o movimento de câmera e o ritmo do vídeo de referência. Crie uma nova cena em uma cafeteria, com uma mulher preparando café e falando naturalmente em português brasileiro."></textarea></label><p class="ajuda">Para indicar uma referência específica no prompt, use &lt;VIDEO_REF_0&gt; para o primeiro vídeo, &lt;VIDEO_REF_1&gt; para o segundo e &lt;VIDEO_REF_2&gt; para o terceiro.</p>
+      <label>Nome do projeto (opcional)<input id="ref-title" maxlength="80" placeholder="Ex.: Cena na cafeteria"></label>
+      <label class="check"><input type="checkbox" id="ref-realism"> Adicionar instruções de realismo ao prompt (vídeo com aparência de celular)</label>
+    </section>
+    <section class="cartao">
+      <div class="passo"><span class="num">3</span><h2>Configurações</h2></div>
+      <div class="grade2">
+        <label>Duração do vídeo novo<select id="ref-duration"><option value="3">3 segundos</option><option value="4">4 segundos</option><option value="5">5 segundos</option><option value="6">6 segundos</option><option value="7">7 segundos</option><option value="8" selected>8 segundos</option><option value="9">9 segundos</option><option value="10">10 segundos</option><option value="11">11 segundos</option><option value="12">12 segundos</option><option value="13">13 segundos</option><option value="14">14 segundos</option><option value="15">15 segundos</option></select></label>
+        <label>Qualidade<select id="ref-quality"><option value="360p">360p · econômico</option><option value="720p">720p</option><option value="1080p" selected>1080p · recomendado</option><option value="4k">4K</option></select></label>
+        <label>Formato<select id="ref-format"><option value="9:16">Vertical · 9:16</option><option value="16:9">Horizontal · 16:9</option></select></label>
+      </div>
+      <label class="check"><input type="checkbox" id="ref-test"> Modo teste (simula sem chamar a IA e sem cobrança)</label>
+      <div id="ref-estimate" class="ref-estimate">Carregando estimativa…</div><p class="ajuda">Estimativa referente à geração do vídeo. A fal.ai também cobra tokens de entrada e processamento; o valor efetivo pode ser maior.</p>
+      <button id="ref-generate" class="botao-pri largo" disabled>Gerar vídeo</button><p id="ref-error" class="risco erro" hidden></p>
+    </section>
+    <section id="ref-result" class="cartao" hidden aria-live="polite"></section>
+  </main>
+  <script src="reference.js?v=1"></script>
+</body>
+</html>

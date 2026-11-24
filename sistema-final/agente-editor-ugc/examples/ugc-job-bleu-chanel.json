@@ -1,0 +1,32 @@
+{
+  "name": "ugc-bleu-de-chanel-parfum",
+  "output": "../../dados/pipelines/pipe-ugc-bleu-chanel-01/video-final-ugc-bleu-de-chanel-legendas.mp4",
+  "qaFrames": 16,
+  "captions": "auto",
+  "scenes": [
+    {
+      "kind": "video",
+      "file": "../../dados/pipelines/pipe-ugc-bleu-chanel-01/cena-01-hook.mp4"
+    },
+    {
+      "kind": "video",
+      "file": "../../dados/pipelines/pipe-ugc-bleu-chanel-01/cena-02-rotina-muda.mp4",
+      "voice": "../../dados/pipelines/pipe-ugc-bleu-chanel-01/voz-rotina.mp3",
+      "voicePreset": "../templates/voz-natural.json"
+    },
+    {
+      "kind": "video",
+      "file": "../../dados/pipelines/pipe-ugc-bleu-chanel-01/cena-03-apresentacao.mp4"
+    },
+    {
+      "kind": "motion",
+      "image": "../../dados/pipelines/pipe-ugc-bleu-chanel-01/assets/frasco-recorte.png",
+      "preset": "../../dados/pipelines/pipe-ugc-bleu-chanel-01/assets/preset-packshot-bleu.json",
+      "voice": "../../dados/pipelines/pipe-ugc-bleu-chanel-01/voz-produto.mp3"
+    },
+    {
+      "kind": "video",
+      "file": "../../dados/pipelines/pipe-ugc-bleu-chanel-01/cena-05-cta.mp4"
+    }
+  ]
+}

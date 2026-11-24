@@ -1,0 +1,27 @@
+{
+  "schema": "gravei/avatar-library/1",
+  "createdAt": "2026-11-22T00:46:27.659Z",
+  "autonomousRequired": true,
+  "avatars": [
+    {
+      "id": "avatar-feminino-ugc",
+      "file": "avatar-feminino-ugc-original.png",
+      "label": "Avatar feminino UGC do teste financeiro",
+      "usage": "Referência visual original; preservar identidade e não sobrescrever",
+      "sha256": "4be4dc1b8494e54da4b8fad041d26c76554eb92d55a68a2ce652fc002c85cca9",
+      "width": 941,
+      "height": 1672,
+      "originalPreserved": true
+    },
+    {
+      "id": "avatar-masculino-ugc",
+      "file": "avatar-masculino-ugc-original.png",
+      "label": "Avatar masculino UGC do teste Bleu de Chanel Parfum",
+      "usage": "Referência visual original; preservar identidade e não sobrescrever",
+      "sha256": "ef6237f47236222c196a090529313c2b7c29b443f22f75eda58ea2596de20e3c",
+      "width": 941,
+      "height": 1672,
+      "originalPreserved": true
+    }
+  ]
+}

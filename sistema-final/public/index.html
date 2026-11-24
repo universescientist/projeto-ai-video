@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gravei</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%23e5484d'/><circle cx='50' cy='50' r='18' fill='white'/></svg>">
+  <link rel="stylesheet" href="app.css?v=8">
+</head>
+<body>
+  <header class="topo">
+    <div class="marca"><span class="rec"></span><strong>Gravei</strong><span class="slogan">vídeos que parecem gravados de verdade</span></div>
+    <div class="topo-dir">
+      <div class="gasto-mes" id="gastoMes" title="Quanto você gastou este mês"></div>
+      <button class="saldo" id="saldo" title="Clique para ajustar">Saldo: …</button>
+      <label class="teste" title="Simula todo o processo sem chamar a IA e sem gastar">
+        <input type="checkbox" id="modoTeste"><span>Modo teste</span>
+      </label>
+    </div>
+  </header>
+
+  <div class="faixa-teste" id="faixaTeste" hidden>Modo teste ligado: nada é gerado de verdade e nada é cobrado.</div>
+
+  <nav class="abas">
+    <button class="aba ativa" data-aba="novo">✚ Novo vídeo</button>
+    <button class="aba" data-aba="meus">🎬 Meus vídeos <span id="contaRodando" class="badge" hidden></span></button>
+    <button class="aba" data-aba="lab">🧪 Laboratório</button>
+    <a class="aba" href="/image.html">🖼 Image-to-Video</a>
+    <a class="aba" href="/reference.html">🎞 Reference-to-Video</a>
+    <button class="aba" data-aba="pipeline">🧩 Pipeline</button>
+    <button class="aba" data-aba="historico">🧾 Histórico</button>
+  </nav>
+
+  <main>
+    <!-- ================= NOVO VÍDEO ================= -->
+    <section id="aba-novo" class="painel">
+      <div class="col-form">
+        <div class="barra-acoes">
+          <span class="ajuda">O rascunho é salvo automaticamente.</span>
+          <div class="acoes-mini">
+            <button class="botao-sec pequeno" id="exemplo">Carregar exemplo</button>
+            <button class="botao-sec pequeno" id="limpar">Começar do zero</button>
+          </div>
+        </div>
+
+        <!-- 1. Pessoa -->
+        <div class="cartao">
+          <div class="passo"><span class="num">1</span><h2>Quem aparece</h2></div>
+          <div class="seg grande" data-campo="pessoaModo">
+            <button data-v="foto">📷 Usar uma foto</button><button data-v="descricao">✍️ Descrever a pessoa</button>
+          </div>
+          <div class="pessoa-foto">
+            <p class="ajuda">Selfie nítida, rosto de frente e bem iluminado. Ela será a mesma pessoa em todas as cenas.</p>
+            <div class="upload" data-alvo="pessoaFoto" data-tipo="image">
+              <input type="file" accept="image/*" hidden>
+              <div class="upload-vazio">📷<br>Enviar foto da pessoa<br><small>JPG ou PNG</small></div>
+            </div>
+            <p class="alerta-campo" id="alertaFoto" hidden></p>
+          </div>
+          <div class="pessoa-desc">
+            <label>Aparência
+              <textarea id="pessoaDesc" rows="2" placeholder="Ex.: mulher brasileira de 28 anos, cabelo castanho escuro ondulado na altura dos ombros, olhos castanhos"></textarea>
+            </label>
+          </div>
+          <div class="grade3c">
+            <div class="campo">
+              <span class="rotulo">É</span>
+              <div class="seg" data-campo="genero"><button data-v="she">Mulher</button><button data-v="he">Homem</button></div>
+            </div>
+            <label>Roupa (igual em todas as cenas)
+              <input id="pessoaRoupa" placeholder="Ex.: camiseta cinza de algodão">
+            </label>
+            <label>Voz
+              <select id="voz">
+                <option value="fem-sp">Feminina · paulista</option>
+                <option value="fem-rj">Feminina · carioca</option>
+                <option value="fem-ne">Feminina · nordestina</option>
+                <option value="masc-sp">Masculina · paulista</option>
+                <option value="masc-rj">Masculina · carioca</option>
+                <option value="masc-ne">Masculina · nordestina</option>
+              </select>
+            </label>
+          </div>
+          <p class="status-pessoa" id="statusPessoa"></p>
+        </div>
+
+        <!-- 2. Cenas -->
+        <div class="cartao">
+          <div class="passo"><span class="num">2</span><h2>Cenas</h2><span class="ajuda direita">Cada cena é um trecho curto. Elas são unidas na ordem.</span></div>
+          <details class="dicas">
+            <summary>💡 Como escrever para sair natural</summary>
+            <ul>
+              <li><b>"Lugar e começo" vira a foto inicial:</b> escreva onde a pessoa está e o que já está na cena (porta aberta, chovendo, produto na mão).</li>
+              <li><b>A fala vai só no campo "Fala"</b>, nunca no "Lugar".</li>
+              <li><b>Uma ação por cena.</b> Ação complexa? Divida em duas cenas.</li>
+              <li><b>Não escreva "celular", "tela" ou "gravar":</b> o sistema já cuida da selfie.</li>
+              <li><b>Evite:</b> marcas e logotipos, abrir portas, comer, espelhos e outras pessoas.</li>
+            </ul>
+          </details>
+          <div id="cenas"></div>
+          <button class="botao-sec largo" id="addCena">+ Adicionar cena</button>
+        </div>
+
+        <!-- 3. Ajustes -->
+        <div class="cartao">
+          <div class="passo"><span class="num">3</span><h2>Ajustes finais</h2></div>
+          <label>Nome do vídeo <input id="titulo" placeholder="Ex.: Café e a primeira chuva"></label>
+          <div class="campo">
+            <span class="rotulo">Qualidade</span>
+            <div class="opcoes" id="qualidades"></div>
+          </div>
+          <div class="campo">
+            <span class="rotulo">Acabamento "cara de celular" <span class="info" title="Suaviza levemente a pele 'perfeita demais' da IA, como o celular faz.">?</span></span>
+            <div class="seg" data-campo="acabamento"><button data-v="leve">Leve</button><button data-v="medio">Médio</button><button data-v="off">Sem</button></div>
+          </div>
+          <details class="avancado">
+            <summary>Referências extras (opcional)</summary>
+            <div class="grade2">
+              <div>
+                <span class="rotulo">Fotos do produto</span>
+                <p class="ajuda">Para a pessoa segurar ou mostrar. Depois escreva na cena, em "Mão livre segura": o produto.</p>
+                <div class="miniaturas" id="produtos"></div>
+                <button class="botao-sec pequeno" id="addProduto">+ Foto de produto</button>
+                <input type="file" id="inputProduto" accept="image/*" multiple hidden>
+              </div>
+              <div>
+                <span class="rotulo">Vídeo de referência <span class="tag">experimental</span></span>
+                <p class="ajuda">Um vídeo curto (até 15s) da pessoa falando, para manter rosto, voz e jeito de falar nas cenas de selfie.</p>
+                <div class="upload pequeno" data-alvo="videoRef" data-tipo="video">
+                  <input type="file" accept="video/*" hidden>
+                  <div class="upload-vazio">🎬 Enviar vídeo</div>
+                </div>
+              </div>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <aside class="col-resumo">
+        <div class="cartao fixo">
+          <h2>Resumo e custo</h2>
+          <div id="resumoPessoa" class="resumo-linha"></div>
+          <div id="estimativa" class="estimativa"></div>
+          <div id="riscos"></div>
+          <button class="botao-pri largo" id="gerar" disabled>Gerar vídeo</button>
+          <p class="ajuda centro" id="avisoGerar"></p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ================= MEUS VÍDEOS ================= -->
+    <section id="aba-meus" class="painel uma" hidden>
+      <div id="lista" class="lista"></div>
+    </section>
+
+    <!-- ================= LABORATÓRIO ================= -->
+    <section id="aba-lab" class="painel" hidden>
+      <div class="col-form">
+        <div class="cartao">
+          <div class="passo"><span class="num">🧪</span><h2>Laboratório: vídeo de referência + instrução</h2></div>
+          <p class="ajuda">Mesmo motor (Gemini Omni Flash), mas sem roteiro: você envia o vídeo de referência e escreve a instrução do jeito que quiser. Bom para testar instruções novas. O resultado aparece em "Meus vídeos" e no "Histórico".</p>
+          <label>Nome do teste <input id="labTitulo" placeholder="Ex.: Teste instrução 1"></label>
+          <div class="campo">
+            <span class="rotulo">Modo</span>
+            <div class="seg grande" data-lab="modo">
+              <button data-v="editar">✏️ Editar o vídeo</button><button data-v="referencia">🎬 Novo vídeo a partir da referência</button><button data-v="continuar">➕ Continuar o vídeo</button>
+            </div>
+            <p class="ajuda" id="labModoAjuda"></p>
+          </div>
+        </div>
+
+        <div class="cartao">
+          <div class="passo"><span class="num">1</span><h2 id="labVideosTitulo">Vídeos de referência</h2></div>
+          <p class="ajuda" id="labVideosAjuda"></p>
+          <div class="miniaturas grandes" id="labVideos"></div>
+          <button class="botao-sec pequeno" id="labAddVideo">+ Adicionar vídeo</button>
+          <input type="file" id="labInputVideo" accept="video/*" multiple hidden>
+          <div class="so-referencia">
+            <span class="rotulo" style="margin-top:16px">Imagens de referência (opcional)</span>
+            <p class="ajuda">Pessoa, produto ou lugar. Até 10.</p>
+            <div class="miniaturas" id="labImagens"></div>
+            <button class="botao-sec pequeno" id="labAddImagem">+ Adicionar imagem</button>
+            <input type="file" id="labInputImagem" accept="image/*" multiple hidden>
+          </div>
+        </div>
+
+        <div class="cartao">
+          <div class="passo"><span class="num">2</span><h2>Instrução</h2></div>
+          <label>O que a IA deve fazer <span class="contador" id="labContador"></span>
+            <textarea id="labInstrucao" rows="6" placeholder="Escreva livremente (português ou inglês). Ex.: Use the person and voice from the reference video. She is now in her kitchen in the morning, holding a coffee mug, and says in Brazilian Portuguese: &quot;Bom dia, gente!&quot;"></textarea>
+          </label>
+          <p class="ajuda">Dica: as referências são enviadas antes da instrução, na ordem. Você pode citá-las ("the reference video", "reference image 1").</p>
+          <label class="check"><input type="checkbox" id="labRealismo"> Adicionar a camada de realismo do Gravei (celular, câmera na mão, pele natural, sem música, português nativo)</label>
+          <details class="avancado" open>
+            <summary>Prompt exato que será enviado</summary>
+            <pre class="prompt" id="labPrompt"></pre>
+          </details>
+        </div>
+
+        <div class="cartao">
+          <div class="passo"><span class="num">3</span><h2>Ajustes</h2></div>
+          <div class="grade2">
+            <label class="nao-editar">Duração <select id="labDuracao"></select></label>
+            <label class="so-editar">Usar do vídeo <select id="labCorte"></select>
+              <small>O vídeo editado sai com essa duração (e o custo também).</small></label>
+            <div class="campo">
+              <span class="rotulo">Qualidade</span>
+              <div class="seg" data-lab="qualidade"><button data-v="360p">360p</button><button data-v="720p">720p</button><button data-v="1080p">1080p</button><button data-v="4k">4K</button></div>
+            </div>
+            <div class="campo so-referencia">
+              <span class="rotulo">Formato</span>
+              <div class="seg" data-lab="formato"><button data-v="9:16">Vertical 9:16</button><button data-v="16:9">Horizontal 16:9</button></div>
+            </div>
+            <div class="campo">
+              <span class="rotulo">Acabamento "cara de celular"</span>
+              <div class="seg" data-lab="acabamento"><button data-v="off">Sem</button><button data-v="leve">Leve</button><button data-v="medio">Médio</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="col-resumo">
+        <div class="cartao fixo">
+          <h2>Custo do teste</h2>
+          <div id="labEstimativa" class="estimativa"></div>
+          <div id="labErros"></div>
+          <button class="botao-pri largo" id="labGerar" disabled>Gerar</button>
+          <p class="ajuda centro">O resultado aparece em "Meus vídeos".</p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ================= PIPELINE ================= -->
+    <section id="aba-pipeline" class="painel" hidden>
+      <div class="col-form">
+        <div class="cartao">
+          <div class="passo"><span class="num">🧩</span><h2>Pipeline completa: um pedido → um anúncio</h2></div>
+          <p class="ajuda">Escreva só o objetivo. A IA escolhe as cenas da biblioteca de referências, escreve o prompt de cada cena, gera tudo com o EDIT, valida e monta o vídeo final.</p>
+          <label>O que você quer
+            <textarea id="pipeBrief" rows="3" placeholder="Ex.: Crie um anúncio UGC de um refrigerante, com uma pessoa mostrando o produto naturalmente."></textarea>
+          </label>
+          <div class="grade2">
+            <label>Biblioteca de referências <select id="pipeBib"></select></label>
+            <label>Número de cenas <select id="pipeCenas"></select></label>
+            <div class="campo">
+              <span class="rotulo">Qualidade</span>
+              <div class="seg" data-pipe="qualidade"><button data-v="360p">360p</button><button data-v="720p">720p</button><button data-v="1080p">1080p</button></div>
+            </div>
+            <div class="campo">
+              <span class="rotulo">Áudio do vídeo final</span>
+              <div class="seg" data-pipe="audio"><button data-v="gerado">O que a IA gerar</button><button data-v="mudo">Sem áudio</button></div>
+            </div>
+          </div>
+          <label class="check"><input type="checkbox" id="pipeValidar" checked> Validar cada cena com IA e corrigir automaticamente (1 nova tentativa por cena, no máximo)</label>
+        </div>
+
+        <div class="cartao" id="pipeBibCartao">
+          <div class="cartao-topo"><h2>Biblioteca</h2><span class="ajuda" id="pipeBibStatus"></span></div>
+          <p class="ajuda">Cada vídeo é analisado <b>uma única vez</b> (cenas, papéis, enquadramento, câmera, contexto e falas) e o resultado fica salvo. Os originais nunca são alterados.</p>
+          <div class="linha-botoes" style="margin-top:0">
+            <button class="botao-sec" id="pipeCatalogar">Catalogar biblioteca</button>
+            <button class="botao-sec" id="pipeVerCatalogo">Ver catálogo</button>
+          </div>
+          <div id="pipeCatalogo"></div>
+        </div>
+
+        <div id="pipeAtual"></div>
+      </div>
+
+      <aside class="col-resumo">
+        <div class="cartao fixo">
+          <h2>Gerar</h2>
+          <p class="ajuda">1º a IA planeja (≈ US$ 0,03) e mostra o custo. Você confirma e aí as cenas são geradas.</p>
+          <button class="botao-pri largo" id="pipeGerar">▶ Gerar Pipeline Completa</button>
+          <p class="ajuda centro" id="pipeAviso"></p>
+          <h2 style="margin-top:18px">Pipelines anteriores</h2>
+          <div id="pipeLista" class="ajuda"></div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ================= HISTÓRICO ================= -->
+    <section id="aba-historico" class="painel uma" hidden>
+      <div class="totais" id="totais"></div>
+      <div class="cartao">
+        <h2>Tudo o que aconteceu</h2>
+        <div id="tabelaHistorico"></div>
+      </div>
+    </section>
+  </main>
+
+  <template id="tpl-cena">
+    <div class="cena">
+      <div class="cena-topo">
+        <button class="cena-abre" data-acao="abrir">▾</button>
+        <strong class="cena-titulo">Cena 1</strong>
+        <span class="cena-resumo"></span>
+        <span class="cena-custo"></span>
+        <div class="acoes-mini">
+          <button class="link" data-acao="subir" title="Mover para cima">↑</button>
+          <button class="link" data-acao="descer" title="Mover para baixo">↓</button>
+          <button class="link" data-acao="duplicar" title="Duplicar">⧉</button>
+          <button class="link perigo" data-acao="remover" title="Remover">✕</button>
+        </div>
+      </div>
+      <div class="cena-corpo">
+        <div class="tipos" data-c="tipo">
+          <button data-v="selfie"><span>🤳</span>Selfie falando</button>
+          <button data-v="traseira"><span>📷</span>Mostrando algo<small>câmera de trás</small></button>
+          <button data-v="meu-video"><span>🎞️</span>Meu vídeo<small>usar como está</small></button>
+          <button data-v="continuar"><span>➕</span>Continuar meu vídeo<small>a IA continua</small></button>
+        </div>
+
+        <div class="t-meuvideo">
+          <span class="rotulo t-so-continuar">Vídeo que a IA vai continuar</span>
+          <span class="rotulo t-so-meu">Seu vídeo (entra no vídeo final do jeito que está, sem custo)</span>
+          <div class="upload" data-c-upload="meuVideo" data-tipo="video"><input type="file" accept="video/*" hidden><div class="upload-vazio">🎞️<br>Enviar vídeo<br><small>MP4 ou MOV</small></div></div>
+          <p class="ajuda" data-info-video></p>
+        </div>
+
+        <div class="t-ia">
+          <div class="campo t-nao-continuar">
+            <span class="rotulo">Movimento</span>
+            <div class="seg" data-c="dinamica"><button data-v="andando">🚶 Andando</button><button data-v="parado">🧍 Parado</button><button data-v="sentado">🪑 Sentado</button></div>
+          </div>
+          <label class="t-nao-continuar"><span class="t-so-selfie">Lugar e como a cena começa</span><span class="t-so-traseira">O que a câmera mostra no começo</span>
+            <textarea data-c="lugar" rows="2" placeholder="Ex.: calçada em frente a um café de bairro, tarde nublada, ela andando devagar"></textarea>
+          </label>
+          <label>O que acontece (uma ação)
+            <input data-c="acao" placeholder="Ex.: continua andando devagar">
+          </label>
+          <label><span class="t-so-selfie">Fala</span><span class="t-so-traseira">Narração (quem filma fala, sem aparecer)</span><span class="t-so-continuar">Fala</span>
+            <span class="contador" data-cont></span>
+            <textarea data-c="fala" rows="2" placeholder="Opcional. Ex.: Gente, olha esse tempo..."></textarea>
+          </label>
+          <div class="grade2">
+            <label class="t-so-selfie">Mão livre segura
+              <input data-c="mao" placeholder="Vazio = mão solta, fora da imagem">
+            </label>
+            <label>Termina assim
+              <input data-c="final" placeholder="Ex.: olha para o céu e dá meio sorriso">
+            </label>
+          </div>
+          <div class="grade3">
+            <label><span class="t-nao-continuar">Duração</span><span class="t-so-continuar">Duração da continuação</span>
+              <select data-c="duracao"><option value="auto">Automática</option></select>
+            </label>
+            <label class="check t-nao-continuar"><input type="checkbox" data-c="mesmoLugar"> Mesmo lugar da cena anterior</label>
+          </div>
+          <details class="avancado t-nao-continuar">
+            <summary>Opções avançadas</summary>
+            <div class="grade2">
+              <div>
+                <span class="rotulo">Foto inicial própria</span>
+                <p class="ajuda">A cena começa exatamente nesta imagem.</p>
+                <div class="upload pequeno" data-c-upload="fotoInicial" data-tipo="image"><input type="file" accept="image/*" hidden><div class="upload-vazio">📷 Enviar</div></div>
+              </div>
+              <div class="t-so-selfie">
+                <span class="rotulo">Vídeo de referência desta cena <span class="tag">experimental</span></span>
+                <div class="upload pequeno" data-c-upload="videoRef" data-tipo="video"><input type="file" accept="video/*" hidden><div class="upload-vazio">🎬 Enviar</div></div>
+              </div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </template>
+
+  <div class="toast" id="toast" hidden></div>
+  <dialog id="modal"><form method="dialog" id="modalConteudo"></form></dialog>
+  <script src="app.js?v=8" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "title": "Gestão Financeira",
+  "message": "Cartão vence em 2 dias",
+  "detail": "R$ 1.240,00 na agenda",
+  "logo": "GF",
+  "tint": "#16b8a1",
+  "start": 1.2,
+  "end": 3.4,
+  "position": "top",
+  "demoOnly": true
+}

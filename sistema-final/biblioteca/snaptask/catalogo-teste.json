@@ -1,0 +1,741 @@
+{
+  "biblioteca": "snaptask",
+  "versao": 1,
+  "videos": {
+    "AD01 - SnapTask - The Cereal Box.mp4": {
+      "arquivo": "AD01 - SnapTask - The Cereal Box.mp4",
+      "digital": "10574782-1794869591678",
+      "duracao": 5,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "(teste) AD01 - SnapTask - The Cereal Box.mp4",
+      "estrutura": "teste",
+      "idioma_fala": null,
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 5,
+          "papel": "gancho",
+          "descricao": "cena 1",
+          "pessoa": {
+            "presente": false,
+            "descricao": null
+          },
+          "objetos": [],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "",
+          "ambiente": "",
+          "luz": "",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": null,
+          "duracao": 5
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:00:22.756Z",
+      "teste": true
+    },
+    "AD02 - SnapTask - The Green Bottle.mp4": {
+      "arquivo": "AD02 - SnapTask - The Green Bottle.mp4",
+      "digital": "49996202-1794869598079",
+      "duracao": 5,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "(teste) AD02 - SnapTask - The Green Bottle.mp4",
+      "estrutura": "teste",
+      "idioma_fala": null,
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 5,
+          "papel": "gancho",
+          "descricao": "cena 1",
+          "pessoa": {
+            "presente": false,
+            "descricao": null
+          },
+          "objetos": [],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "",
+          "ambiente": "",
+          "luz": "",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": null,
+          "duracao": 5
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:00:22.757Z",
+      "teste": true
+    },
+    "AD03 - SnapTask - Before You Throw It Away.mp4": {
+      "arquivo": "AD03 - SnapTask - Before You Throw It Away.mp4",
+      "digital": "36918364-1794869603434",
+      "duracao": 5,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "(teste) AD03 - SnapTask - Before You Throw It Away.mp4",
+      "estrutura": "teste",
+      "idioma_fala": null,
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 5,
+          "papel": "gancho",
+          "descricao": "cena 1",
+          "pessoa": {
+            "presente": false,
+            "descricao": null
+          },
+          "objetos": [],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "",
+          "ambiente": "",
+          "luz": "",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": null,
+          "duracao": 5
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:00:22.757Z",
+      "teste": true
+    },
+    "AD04 - SnapTask - No Followers Needed.mp4": {
+      "arquivo": "AD04 - SnapTask - No Followers Needed.mp4",
+      "digital": "22147894-1794869607552",
+      "duracao": 5,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "(teste) AD04 - SnapTask - No Followers Needed.mp4",
+      "estrutura": "teste",
+      "idioma_fala": null,
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 5,
+          "papel": "gancho",
+          "descricao": "cena 1",
+          "pessoa": {
+            "presente": false,
+            "descricao": null
+          },
+          "objetos": [],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "",
+          "ambiente": "",
+          "luz": "",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": null,
+          "duracao": 5
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:00:22.757Z",
+      "teste": true
+    },
+    "AD05 - SnapTask - A Different Way to Look Around.mp4": {
+      "arquivo": "AD05 - SnapTask - A Different Way to Look Around.mp4",
+      "digital": "30956185-1794869612352",
+      "duracao": 5,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "(teste) AD05 - SnapTask - A Different Way to Look Around.mp4",
+      "estrutura": "teste",
+      "idioma_fala": null,
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 5,
+          "papel": "gancho",
+          "descricao": "cena 1",
+          "pessoa": {
+            "presente": false,
+            "descricao": null
+          },
+          "objetos": [],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "",
+          "ambiente": "",
+          "luz": "",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": null,
+          "duracao": 5
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:00:22.757Z",
+      "teste": true
+    },
+    "AD06 - SnapTask - The Photo You Would Never Post.mp4": {
+      "arquivo": "AD06 - SnapTask - The Photo You Would Never Post.mp4",
+      "digital": "22621959-1794869618067",
+      "duracao": 5,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "(teste) AD06 - SnapTask - The Photo You Would Never Post.mp4",
+      "estrutura": "teste",
+      "idioma_fala": null,
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 5,
+          "papel": "gancho",
+          "descricao": "cena 1",
+          "pessoa": {
+            "presente": false,
+            "descricao": null
+          },
+          "objetos": [],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "",
+          "ambiente": "",
+          "luz": "",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": null,
+          "duracao": 5
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:00:22.758Z",
+      "teste": true
+    },
+    "AD07 - SnapTask - Why Would AI Need That.mp4": {
+      "arquivo": "AD07 - SnapTask - Why Would AI Need That.mp4",
+      "digital": "35684932-1794869623965",
+      "duracao": 5,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "(teste) AD07 - SnapTask - Why Would AI Need That.mp4",
+      "estrutura": "teste",
+      "idioma_fala": null,
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 5,
+          "papel": "gancho",
+          "descricao": "cena 1",
+          "pessoa": {
+            "presente": false,
+            "descricao": null
+          },
+          "objetos": [],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "",
+          "ambiente": "",
+          "luz": "",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": null,
+          "duracao": 5
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:00:22.758Z",
+      "teste": true
+    },
+    "AD08 - SnapTask - Right Object Wrong Photo.mp4": {
+      "arquivo": "AD08 - SnapTask - Right Object Wrong Photo.mp4",
+      "digital": "30460840-1794869630132",
+      "duracao": 5,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "(teste) AD08 - SnapTask - Right Object Wrong Photo.mp4",
+      "estrutura": "teste",
+      "idioma_fala": null,
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 5,
+          "papel": "gancho",
+          "descricao": "cena 1",
+          "pessoa": {
+            "presente": false,
+            "descricao": null
+          },
+          "objetos": [],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "",
+          "ambiente": "",
+          "luz": "",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": null,
+          "duracao": 5
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:00:22.758Z",
+      "teste": true
+    },
+    "AD09 - SnapTask - Look Next to You.mp4": {
+      "arquivo": "AD09 - SnapTask - Look Next to You.mp4",
+      "digital": "34597512-1794869636556",
+      "duracao": 5,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "(teste) AD09 - SnapTask - Look Next to You.mp4",
+      "estrutura": "teste",
+      "idioma_fala": null,
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 5,
+          "papel": "gancho",
+          "descricao": "cena 1",
+          "pessoa": {
+            "presente": false,
+            "descricao": null
+          },
+          "objetos": [],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "",
+          "ambiente": "",
+          "luz": "",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": null,
+          "duracao": 5
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:00:22.759Z",
+      "teste": true
+    },
+    "AD10 - SnapTask - The Approval Part.mp4": {
+      "arquivo": "AD10 - SnapTask - The Approval Part.mp4",
+      "digital": "32954987-1794869641616",
+      "duracao": 5,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "(teste) AD10 - SnapTask - The Approval Part.mp4",
+      "estrutura": "teste",
+      "idioma_fala": null,
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 5,
+          "papel": "gancho",
+          "descricao": "cena 1",
+          "pessoa": {
+            "presente": false,
+            "descricao": null
+          },
+          "objetos": [],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "",
+          "ambiente": "",
+          "luz": "",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": null,
+          "duracao": 5
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:00:22.759Z",
+      "teste": true
+    },
+    "SnapTask_Codex_C01_maca.mp4": {
+      "arquivo": "SnapTask_Codex_C01_maca.mp4",
+      "digital": "12932650-1794869553024",
+      "duracao": 5,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "(teste) SnapTask_Codex_C01_maca.mp4",
+      "estrutura": "teste",
+      "idioma_fala": null,
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 5,
+          "papel": "gancho",
+          "descricao": "cena 1",
+          "pessoa": {
+            "presente": false,
+            "descricao": null
+          },
+          "objetos": [],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "",
+          "ambiente": "",
+          "luz": "",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": null,
+          "duracao": 5
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:00:22.759Z",
+      "teste": true
+    },
+    "SnapTask_Codex_C02_torradeira.mp4": {
+      "arquivo": "SnapTask_Codex_C02_torradeira.mp4",
+      "digital": "15687040-1794869556213",
+      "duracao": 5,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "(teste) SnapTask_Codex_C02_torradeira.mp4",
+      "estrutura": "teste",
+      "idioma_fala": null,
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 5,
+          "papel": "gancho",
+          "descricao": "cena 1",
+          "pessoa": {
+            "presente": false,
+            "descricao": null
+          },
+          "objetos": [],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "",
+          "ambiente": "",
+          "luz": "",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": null,
+          "duracao": 5
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:00:22.760Z",
+      "teste": true
+    },
+    "SnapTask_Codex_C03_relogio.mp4": {
+      "arquivo": "SnapTask_Codex_C03_relogio.mp4",
+      "digital": "14838610-1794869561069",
+      "duracao": 5,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "(teste) SnapTask_Codex_C03_relogio.mp4",
+      "estrutura": "teste",
+      "idioma_fala": null,
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 5,
+          "papel": "gancho",
+          "descricao": "cena 1",
+          "pessoa": {
+            "presente": false,
+            "descricao": null
+          },
+          "objetos": [],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "",
+          "ambiente": "",
+          "luz": "",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": null,
+          "duracao": 5
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:00:22.760Z",
+      "teste": true
+    },
+    "SnapTask_Codex_C04_porta-retrato.mp4": {
+      "arquivo": "SnapTask_Codex_C04_porta-retrato.mp4",
+      "digital": "16332914-1794869564589",
+      "duracao": 5,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "(teste) SnapTask_Codex_C04_porta-retrato.mp4",
+      "estrutura": "teste",
+      "idioma_fala": null,
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 5,
+          "papel": "gancho",
+          "descricao": "cena 1",
+          "pessoa": {
+            "presente": false,
+            "descricao": null
+          },
+          "objetos": [],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "",
+          "ambiente": "",
+          "luz": "",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": null,
+          "duracao": 5
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:00:22.760Z",
+      "teste": true
+    },
+    "SnapTask_Codex_C05_galochas.mp4": {
+      "arquivo": "SnapTask_Codex_C05_galochas.mp4",
+      "digital": "17395618-1794869569120",
+      "duracao": 5,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "(teste) SnapTask_Codex_C05_galochas.mp4",
+      "estrutura": "teste",
+      "idioma_fala": null,
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 5,
+          "papel": "gancho",
+          "descricao": "cena 1",
+          "pessoa": {
+            "presente": false,
+            "descricao": null
+          },
+          "objetos": [],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "",
+          "ambiente": "",
+          "luz": "",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": null,
+          "duracao": 5
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:00:22.761Z",
+      "teste": true
+    },
+    "SnapTask_Codex_C06_cabo.mp4": {
+      "arquivo": "SnapTask_Codex_C06_cabo.mp4",
+      "digital": "13216567-1794869572351",
+      "duracao": 5,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "(teste) SnapTask_Codex_C06_cabo.mp4",
+      "estrutura": "teste",
+      "idioma_fala": null,
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 5,
+          "papel": "gancho",
+          "descricao": "cena 1",
+          "pessoa": {
+            "presente": false,
+            "descricao": null
+          },
+          "objetos": [],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "",
+          "ambiente": "",
+          "luz": "",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": null,
+          "duracao": 5
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:00:22.761Z",
+      "teste": true
+    },
+    "SnapTask_Codex_C07_cinto.mp4": {
+      "arquivo": "SnapTask_Codex_C07_cinto.mp4",
+      "digital": "14153632-1794869575204",
+      "duracao": 5,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "(teste) SnapTask_Codex_C07_cinto.mp4",
+      "estrutura": "teste",
+      "idioma_fala": null,
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 5,
+          "papel": "gancho",
+          "descricao": "cena 1",
+          "pessoa": {
+            "presente": false,
+            "descricao": null
+          },
+          "objetos": [],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "",
+          "ambiente": "",
+          "luz": "",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": null,
+          "duracao": 5
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:00:22.761Z",
+      "teste": true
+    },
+    "SnapTask_Codex_C08_vaso.mp4": {
+      "arquivo": "SnapTask_Codex_C08_vaso.mp4",
+      "digital": "19097852-1794869578887",
+      "duracao": 5,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "(teste) SnapTask_Codex_C08_vaso.mp4",
+      "estrutura": "teste",
+      "idioma_fala": null,
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 5,
+          "papel": "gancho",
+          "descricao": "cena 1",
+          "pessoa": {
+            "presente": false,
+            "descricao": null
+          },
+          "objetos": [],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "",
+          "ambiente": "",
+          "luz": "",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": null,
+          "duracao": 5
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:00:22.762Z",
+      "teste": true
+    },
+    "SnapTask_Codex_C09_fone.mp4": {
+      "arquivo": "SnapTask_Codex_C09_fone.mp4",
+      "digital": "17774448-1794869582470",
+      "duracao": 5,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "(teste) SnapTask_Codex_C09_fone.mp4",
+      "estrutura": "teste",
+      "idioma_fala": null,
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 5,
+          "papel": "gancho",
+          "descricao": "cena 1",
+          "pessoa": {
+            "presente": false,
+            "descricao": null
+          },
+          "objetos": [],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "",
+          "ambiente": "",
+          "luz": "",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": null,
+          "duracao": 5
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:00:22.762Z",
+      "teste": true
+    },
+    "SnapTask_Codex_C10_chaleira.mp4": {
+      "arquivo": "SnapTask_Codex_C10_chaleira.mp4",
+      "digital": "16790979-1794869585678",
+      "duracao": 5,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "(teste) SnapTask_Codex_C10_chaleira.mp4",
+      "estrutura": "teste",
+      "idioma_fala": null,
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 5,
+          "papel": "gancho",
+          "descricao": "cena 1",
+          "pessoa": {
+            "presente": false,
+            "descricao": null
+          },
+          "objetos": [],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "",
+          "ambiente": "",
+          "luz": "",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": null,
+          "duracao": 5
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:00:22.762Z",
+      "teste": true
+    },
+    "SnapTask_Extra_C11_bone.mp4": {
+      "arquivo": "SnapTask_Extra_C11_bone.mp4",
+      "digital": "17936834-1794869589252",
+      "duracao": 5,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "(teste) SnapTask_Extra_C11_bone.mp4",
+      "estrutura": "teste",
+      "idioma_fala": null,
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 5,
+          "papel": "gancho",
+          "descricao": "cena 1",
+          "pessoa": {
+            "presente": false,
+            "descricao": null
+          },
+          "objetos": [],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "",
+          "ambiente": "",
+          "luz": "",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": null,
+          "duracao": 5
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:00:22.762Z",
+      "teste": true
+    }
+  }
+}

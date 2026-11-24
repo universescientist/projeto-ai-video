@@ -1,0 +1,11 @@
+{
+  "title": "Lembrete demonstrativo",
+  "message": "Veja os detalhes no aplicativo",
+  "detail": "Exemplo visual configurável",
+  "logo": "UG",
+  "tint": "#16b8a1",
+  "start": 0.45,
+  "end": 1.4,
+  "position": "top",
+  "demoOnly": true
+}

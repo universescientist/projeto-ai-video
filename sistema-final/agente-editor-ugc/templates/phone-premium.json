@@ -1,0 +1,14 @@
+{
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "duration": 7.5,
+  "entranceSeconds": 1.05,
+  "floatAmplitude": 4,
+  "motionScaleDelta": 0.024,
+  "tiltStart": -0.14,
+  "highlightRegions": false,
+  "background": "#0c1122",
+  "tint1": "#33bfb9",
+  "tint2": "#9875ff"
+}

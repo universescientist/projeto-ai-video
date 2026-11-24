@@ -1,0 +1,51 @@
+[
+  {
+    "id": "C5-andando",
+    "model": "omni-flash",
+    "character": "ana",
+    "duration": 8,
+    "aspect_ratio": "9:16",
+    "resolution": "1080p",
+    "dialogue": "Gente, eu saí só pra pegar um café e olha esse tempo... há cinco minutos tava sol.",
+    "dynamic": "andando",
+    "scene": "She is on an ordinary Brazilian city sidewalk near a small neighborhood café on an overcast afternoon, with parked cars, power lines and a few distant pedestrians behind her.",
+    "ending": "she glances up at the cloudy sky with a small half-smile",
+    "free_hand": "holds a takeaway paper coffee cup at chest height"
+  },
+  {
+    "id": "C4-andando",
+    "model": "omni-flash",
+    "character": "ana",
+    "duration": 8,
+    "aspect_ratio": "9:16",
+    "resolution": "1080p",
+    "dialogue": "Gente, eu saí só pra pegar um café e olha esse tempo... há cinco minutos tava sol.",
+    "dynamic": "andando",
+    "scene": "She is on an ordinary Brazilian city sidewalk near a small neighborhood café on an overcast afternoon, with parked cars, power lines and a few distant pedestrians behind her.",
+    "ending": "she glances up at the cloudy sky with a small half-smile"
+  },
+  {
+    "id": "C2-andando",
+    "model": "omni-flash",
+    "character": "ana",
+    "duration": 8,
+    "aspect_ratio": "9:16",
+    "resolution": "1080p",
+    "dialogue": "Gente, eu saí só pra pegar um café e olha esse tempo... há cinco minutos tava sol.",
+    "dynamic": "andando",
+    "scene": "She is on an ordinary Brazilian city sidewalk near a small neighborhood café on an overcast afternoon, with parked cars, power lines and a few distant pedestrians behind her.",
+    "ending": "she glances up at the cloudy sky with a small half-smile"
+  },
+  {
+    "id": "C3-parado",
+    "model": "omni-flash",
+    "character": "ana",
+    "duration": 8,
+    "aspect_ratio": "9:16",
+    "resolution": "1080p",
+    "dialogue": "Gente, eu saí só pra pegar um café e olha esse tempo... há cinco minutos tava sol.",
+    "dynamic": "parado",
+    "scene": "She is standing on an ordinary Brazilian city sidewalk right outside a small neighborhood café on an overcast afternoon, with parked cars, power lines and a few distant pedestrians behind her.",
+    "ending": "she glances up at the cloudy sky with a small half-smile"
+  }
+]

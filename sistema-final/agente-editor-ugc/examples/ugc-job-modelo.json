@@ -1,0 +1,36 @@
+{
+  "name": "ugc-produto-exemplo",
+  "output": "../output/ugc-produto-final.mp4",
+  "qaFrames": 16,
+  "captions": "auto",
+  "scenes": [
+    {
+      "kind": "video",
+      "file": "assets/01-hook.mp4",
+      "speed": 1.3
+    },
+    {
+      "kind": "video",
+      "file": "assets/02-atuacao-sem-fala.mp4",
+      "notification": "../templates/notificacao.json",
+      "voice": "assets/02-narracao.mp3",
+      "voicePreset": "../templates/voz-natural.json"
+    },
+    {
+      "kind": "video",
+      "file": "assets/03-apresentacao.mp4",
+      "speed": 1.3,
+      "zoom": "../templates/zoom-corte.json"
+    },
+    {
+      "kind": "phone",
+      "image": "assets/04-print-produto.png",
+      "preset": "../templates/phone-premium.json",
+      "voice": "assets/04-narracao.mp3"
+    },
+    {
+      "kind": "video",
+      "file": "assets/05-cta-falando.mp4"
+    }
+  ]
+}

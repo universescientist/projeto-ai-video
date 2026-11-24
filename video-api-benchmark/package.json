@@ -1,0 +1,16 @@
+{
+  "name": "video-api-benchmark",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node benchmark.mjs",
+    "batch": "node batch.mjs",
+    "gerar": "node batch.mjs",
+    "projeto": "node projeto.mjs"
+  },
+  "dependencies": {
+    "@fal-ai/client": "^1.6.2",
+    "dotenv": "^16.4.7"
+  }
+}

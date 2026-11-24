@@ -1,0 +1,4 @@
+#!/bin/zsh
+# Entrada executável da skill no Mac; caminhos independentes do cwd.
+ROOT="$(cd "$(dirname "$0")" && pwd)"
+exec node "$ROOT/editor-ugc.mjs" "$@"

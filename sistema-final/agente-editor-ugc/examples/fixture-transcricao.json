@@ -1,0 +1,42 @@
+{
+  "text": "Olha esse exemplo! Tudo pronto.",
+  "words": [
+    {
+      "start": 0.16,
+      "end": 0.5,
+      "word": "Olha"
+    },
+    {
+      "start": 0.5,
+      "end": 0.91,
+      "word": "esse"
+    },
+    {
+      "start": 0.91,
+      "end": 1.44,
+      "word": "exemplo!"
+    },
+    {
+      "start": 1.8,
+      "end": 2.16,
+      "word": "Tudo"
+    },
+    {
+      "start": 2.16,
+      "end": 2.55,
+      "word": "pronto."
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.16,
+      "end": 1.44,
+      "text": "Olha esse exemplo!"
+    },
+    {
+      "start": 1.8,
+      "end": 2.55,
+      "text": "Tudo pronto."
+    }
+  ]
+}

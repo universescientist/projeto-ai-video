@@ -1,0 +1,19 @@
+{
+  "name": "agente-editor-ugc",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Skill executável local para edição, legendas, motion, mixagem e QA de vídeo UGC no macOS via Autonomous",
+  "scripts": {
+    "doctor": "node editor-ugc.mjs doctor",
+    "smoke": "node editor-ugc.mjs run --job examples/ugc-job-smoke.json --force",
+    "test": "node tests/test-editor.mjs",
+    "help": "node editor-ugc.mjs help"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "os": [
+    "darwin"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "duration": 6,
+  "entry": "slide-up",
+  "entryDuration": 0.85,
+  "imageSize": 0.76,
+  "floatAmplitude": 7,
+  "tiltDegrees": -2,
+  "zoomEnd": 1.04,
+  "background": "#0b1121",
+  "accent": "#37aeb7"
+}

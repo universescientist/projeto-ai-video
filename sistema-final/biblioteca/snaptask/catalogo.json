@@ -1,0 +1,2879 @@
+{
+  "biblioteca": "snaptask",
+  "versao": 1,
+  "videos": {
+    "AD01 - SnapTask - The Cereal Box.mp4": {
+      "arquivo": "AD01 - SnapTask - The Cereal Box.mp4",
+      "digital": "10574782-1794869591678",
+      "duracao": 36.88,
+      "largura": 720,
+      "altura": 1280,
+      "resumo": "Uma mulher apresenta uma caixa de cereal e explica como ganhar dinheiro tirando fotos de objetos do cotidiano para missões no aplicativo SnapTask, mostrando o processo de submissão e aprovação para receber a recompensa.",
+      "estrutura": "gancho → pessoa → objeto → demonstração → resultado → encerramento",
+      "idioma_fala": "inglês",
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 10.5,
+          "papel": "gancho",
+          "descricao": "Uma mulher sorridente, de camiseta azul, segura uma caixa de cereal azul com flocos de milho e leite, e pergunta se R$7 por uma foto disso é um bom negócio, explicando que é uma missão do SnapTask.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher de pele clara, cabelo castanho escuro na altura dos ombros, olhos castanhos, vestindo uma camiseta azul lisa. Idade aparente: 30-40 anos."
+          },
+          "objetos": [
+            "caixa de cereal"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "câmera fixa, mulher parada",
+          "ambiente": "cozinha com armários brancos, pia e janela ao fundo",
+          "luz": "luz natural e ambiente clara",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "Seven dollars for a photo of this? It's a cereal box. And that's the reward listed for the SnapTask mission.",
+          "duracao": 10.5
+        },
+        {
+          "id": 2,
+          "inicio": 10.5,
+          "fim": 30.5,
+          "papel": "demonstracao",
+          "descricao": "A mulher continua segurando a caixa de cereal e explica que o aplicativo mostra exatamente como a foto deve ser tirada (objeto, posição, ângulo). Ela descreve o processo de seguir as instruções, tirar a foto, submeter para revisão e, se aprovada, o dinheiro é creditado na conta do SnapTask.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher de pele clara, cabelo castanho escuro na altura dos ombros, olhos castanhos, vestindo uma camiseta azul lisa. Idade aparente: 30-40 anos."
+          },
+          "objetos": [
+            "caixa de cereal"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "câmera fixa, mulher parada",
+          "ambiente": "cozinha com armários brancos, pia e janela ao fundo",
+          "luz": "luz natural e ambiente clara",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "Here's what caught my attention. It shows you exactly what the photo needs to look like. The object, the position, the angle. You follow the instructions, take your shot, and submit it for review. If it's approved, the reward goes into your SnapTask balance.",
+          "duracao": 20
+        },
+        {
+          "id": 3,
+          "inicio": 30.5,
+          "fim": 36.875,
+          "papel": "encerramento",
+          "descricao": "A mulher encoraja o espectador a tocar em 'Saiba Mais' antes de jogar fora a caixa, para ver quais missões estão disponíveis.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher de pele clara, cabelo castanho escuro na altura dos ombros, olhos castanhos, vestindo uma camiseta azul lisa. Idade aparente: 30-40 anos."
+          },
+          "objetos": [
+            "caixa de cereal"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "câmera fixa, mulher parada",
+          "ambiente": "cozinha com armários brancos, pia e janela ao fundo",
+          "luz": "luz natural e ambiente clara",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "Before you toss that box, tap learn more. See what the available missions are asking for.",
+          "duracao": 6.38
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:08:06.776Z"
+    },
+    "AD02 - SnapTask - The Green Bottle.mp4": {
+      "arquivo": "AD02 - SnapTask - The Green Bottle.mp4",
+      "digital": "49996202-1794869598079",
+      "duracao": 40.35,
+      "largura": 496,
+      "altura": 864,
+      "resumo": "O vídeo apresenta o aplicativo SnapTask, que permite aos usuários ganhar dinheiro tirando fotos de objetos cotidianos. O narrador usa uma garrafa de água verde como exemplo de um objeto que pode ser fotografado para uma missão.",
+      "estrutura": "gancho → objeto → pessoa → demonstração → encerramento",
+      "idioma_fala": "inglês",
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 10.2,
+          "papel": "gancho",
+          "descricao": "Um homem segura uma garrafa de água verde e pergunta por que ele está interessado no objeto mais chato de sua bancada.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Homem caucasiano, 30-40 anos, cabelo castanho encaracolado, barba por fazer, camiseta cinza."
+          },
+          "objetos": [
+            "garrafa de água verde"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "câmera fixa, sujeito parado",
+          "ambiente": "cozinha clara com bancadas de granito e armários brancos",
+          "luz": "luz natural brilhante",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "Tell me why I'm suddenly interested in the most boring thing on my counter. This. A green bottle.",
+          "duracao": 10.2
+        },
+        {
+          "id": 2,
+          "inicio": 10.2,
+          "fim": 30.5,
+          "papel": "demonstracao",
+          "descricao": "O homem explica que o SnapTask tem missões de fotos para objetos do dia a dia. Se um pedido atual corresponder a algo que o usuário já possui, ele pode tirar uma foto, seguir as instruções e enviar para revisão. Se aprovado, o dinheiro vai para o saldo do usuário.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Homem caucasiano, 30-40 anos, cabelo castanho encaracolado, barba por fazer, camiseta cinza."
+          },
+          "objetos": [
+            "garrafa de água verde"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "câmera fixa, sujeito parado",
+          "ambiente": "cozinha clara com bancadas de granito e armários brancos",
+          "luz": "luz natural brilhante",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "SnapTask has photo missions for everyday objects. If a current request matches something you already have, you could have your next photo subject sitting right there. Check the example, follow the instructions, and submit your photo for review. If it's approved, the reward goes into your balance.",
+          "duracao": 20.3
+        },
+        {
+          "id": 3,
+          "inicio": 30.5,
+          "fim": 40.352,
+          "papel": "encerramento",
+          "descricao": "O homem pergunta o que o espectador já tem em casa e os convida a tocar em 'Saiba mais' para verificar as missões.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Homem caucasiano, 30-40 anos, cabelo castanho encaracolado, barba por fazer, camiseta cinza."
+          },
+          "objetos": [
+            "garrafa de água verde"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "câmera fixa, sujeito parado",
+          "ambiente": "cozinha clara com bancadas de granito e armários brancos",
+          "luz": "luz natural brilhante",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "Now, I'm curious, what have you already got at home? Tap learn more and check the missions.",
+          "duracao": 9.85
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:19:25.708Z"
+    },
+    "AD03 - SnapTask - Before You Throw It Away.mp4": {
+      "arquivo": "AD03 - SnapTask - Before You Throw It Away.mp4",
+      "digital": "36918364-1794869603434",
+      "duracao": 40.35,
+      "largura": 496,
+      "altura": 864,
+      "resumo": "O vídeo mostra uma mulher na cozinha prestes a jogar uma caixa de cereal no lixo reciclável. Ela explica que a caixa ainda pode ser útil para missões de fotos do aplicativo SnapTask, onde os usuários podem ganhar recompensas por enviar fotos de objetos do dia a dia.",
+      "estrutura": "gancho → pessoa → objeto → demonstração → resultado → encerramento",
+      "idioma_fala": "inglês",
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 10,
+          "papel": "gancho",
+          "descricao": "Uma mulher com cabelo ruivo encaracolado e sardas, vestindo uma camiseta verde, está na cozinha segurando uma caixa de cereal azul vazia sobre uma lixeira de reciclagem azul. Ela faz uma expressão de surpresa e começa a falar.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher, cabelo ruivo encaracolado, sardas, camiseta verde, 30-40 anos."
+          },
+          "objetos": [
+            "caixa de cereal",
+            "lixeira de reciclagem"
+          ],
+          "enquadramento": "close",
+          "camera": "selfie",
+          "movimento": "câmera fixa, pessoa com movimento mínimo",
+          "ambiente": "cozinha",
+          "luz": "iluminação natural e artificial, clara",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "Wait. Before that goes in the recycling, check something. That cereal box might still have a job to do.",
+          "duracao": 10
+        },
+        {
+          "id": 2,
+          "inicio": 10,
+          "fim": 30,
+          "papel": "demonstracao",
+          "descricao": "A mulher continua na mesma posição, explicando que o aplicativo SnapTask pede fotos de objetos do dia a dia, incluindo aqueles que seriam jogados fora. Ela incentiva a abrir as missões disponíveis, verificar se o objeto corresponde e seguir as instruções para enviar a foto.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher, cabelo ruivo encaracolado, sardas, camiseta verde, 30-40 anos."
+          },
+          "objetos": [
+            "caixa de cereal",
+            "lixeira de reciclagem"
+          ],
+          "enquadramento": "close",
+          "camera": "selfie",
+          "movimento": "câmera fixa, pessoa com movimento mínimo",
+          "ambiente": "cozinha",
+          "luz": "iluminação natural e artificial, clara",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "Some SnapTask photo missions ask for everyday objects, including things you might be about to throw away. Open the available missions, see whether you have the right object, and follow the photo instructions. Submit your shot for review.",
+          "duracao": 20
+        },
+        {
+          "id": 3,
+          "inicio": 30,
+          "fim": 40.352,
+          "papel": "resultado",
+          "descricao": "A mulher explica que, se a foto for aprovada, a recompensa listada é adicionada ao saldo do SnapTask. Ela finaliza incentivando a clicar em 'Saiba Mais' antes de limpar o balcão para ver o que está sendo solicitado.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher, cabelo ruivo encaracolado, sardas, camiseta verde, 30-40 anos."
+          },
+          "objetos": [
+            "caixa de cereal",
+            "lixeira de reciclagem"
+          ],
+          "enquadramento": "close",
+          "camera": "selfie",
+          "movimento": "câmera fixa, pessoa com movimento mínimo",
+          "ambiente": "cozinha",
+          "luz": "iluminação natural e artificial, clara",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "If it's approved, the listed reward is added to your SnapTask balance. Before you clear that counter, tap learn more and see what's being requested.",
+          "duracao": 10.35
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:19:47.733Z"
+    },
+    "AD04 - SnapTask - No Followers Needed.mp4": {
+      "arquivo": "AD04 - SnapTask - No Followers Needed.mp4",
+      "digital": "22147894-1794869607552",
+      "duracao": 31.94,
+      "largura": 496,
+      "altura": 864,
+      "resumo": "O vídeo apresenta o aplicativo SnapTask, que permite aos usuários ganhar dinheiro tirando fotos de objetos específicos. O narrador explica que não é necessário ter muitos seguidores ou vender produtos, apenas seguir as instruções para a foto e ser aprovado para receber a recompensa.",
+      "estrutura": "gancho → pessoa → demonstração → resultado → encerramento",
+      "idioma_fala": "inglês",
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 10.2,
+          "papel": "gancho",
+          "descricao": "Um homem sorridente, de óculos, segura um carregador de celular branco e explica que não é preciso ter seguidores para ganhar dinheiro com fotos, apenas seguir as instruções.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Homem jovem, cabelo castanho, óculos, camiseta bege."
+          },
+          "objetos": [
+            "carregador de celular"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "câmera fixa, homem gesticula com o carregador",
+          "ambiente": "Sala de estar/escritório com estante e plantas ao fundo",
+          "luz": "Luz natural clara",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "You could have zero followers and still do this. Because a photo mission isn't checking how popular you are. It's checking whether your photo matches a specific request.",
+          "duracao": 10.2
+        },
+        {
+          "id": 2,
+          "inicio": 10.2,
+          "fim": 17.5,
+          "papel": "demonstracao",
+          "descricao": "O homem continua segurando o carregador e explica o processo do SnapTask: escolher uma missão, ver o exemplo e seguir as instruções para o objeto e ângulo.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Homem jovem, cabelo castanho, óculos, camiseta bege."
+          },
+          "objetos": [
+            "carregador de celular"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "câmera fixa, homem gesticula levemente",
+          "ambiente": "Sala de estar/escritório com estante e plantas ao fundo",
+          "luz": "Luz natural clara",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "On SnapTask, you choose an available mission, look at the example, and follow the instructions for the object and angle.",
+          "duracao": 7.3
+        },
+        {
+          "id": 3,
+          "inicio": 17.5,
+          "fim": 27.5,
+          "papel": "resultado",
+          "descricao": "O homem explica que, após submeter a foto e ser aprovado, a recompensa é adicionada ao saldo, reforçando que não é preciso construir audiência ou vender nada.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Homem jovem, cabelo castanho, óculos, camiseta bege."
+          },
+          "objetos": [
+            "carregador de celular"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "câmera fixa, homem gesticula levemente",
+          "ambiente": "Sala de estar/escritório com estante e plantas ao fundo",
+          "luz": "Luz natural clara",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "Submit your photo for review. If it's approved, the reward goes into your balance. No audience to build. Nothing to sell.",
+          "duracao": 10
+        },
+        {
+          "id": 4,
+          "inicio": 27.5,
+          "fim": 31.9,
+          "papel": "encerramento",
+          "descricao": "O homem convida o espectador a tocar em 'Saiba Mais' para descobrir o que pode ser fotografado com itens que já possui.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Homem jovem, cabelo castanho, óculos, camiseta bege."
+          },
+          "objetos": [
+            "carregador de celular"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "câmera fixa, homem gesticula levemente",
+          "ambiente": "Sala de estar/escritório com estante e plantas ao fundo",
+          "luz": "Luz natural clara",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "Tap learn more and see what you could photograph with things you already own.",
+          "duracao": 4.4
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:20:01.429Z"
+    },
+    "AD05 - SnapTask - A Different Way to Look Around.mp4": {
+      "arquivo": "AD05 - SnapTask - A Different Way to Look Around.mp4",
+      "digital": "30956185-1794869612352",
+      "duracao": 36.56,
+      "largura": 496,
+      "altura": 864,
+      "resumo": "Este anúncio mostra uma mulher na cozinha que percebe como um objeto comum, uma caixa de cereal, pode se tornar interessante ao ser visto através da lente do aplicativo SnapTask. O aplicativo permite que os usuários encontrem missões de fotos remuneradas com objetos do dia a dia, transformando a percepção do ambiente ao redor e oferecendo uma forma de ganhar dinheiro.",
+      "estrutura": "gancho → pessoa → demonstração → resultado → encerramento",
+      "idioma_fala": "inglês",
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 6.3,
+          "papel": "gancho",
+          "descricao": "Uma mulher sorri para a câmera enquanto segura uma caixa de cereal aberta, com flocos de milho e mirtilos visíveis. Ela questiona como uma caixa de cereal pode tornar tudo na bancada mais interessante.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher de pele clara, cabelos castanhos escuros e cacheados presos em um rabo de cavalo, vestindo uma camiseta amarela clara. Idade aparente: 30-40 anos."
+          },
+          "objetos": [
+            "caixa de cereal",
+            "flocos de milho",
+            "mirtilos"
+          ],
+          "enquadramento": "close",
+          "camera": "selfie",
+          "movimento": "Câmera fixa, mulher sorri e fala olhando para a câmera.",
+          "ambiente": "Cozinha com bancadas claras, armários brancos e eletrodomésticos de aço inoxidável. Há uma garrafa verde e uma fruteira ao fundo.",
+          "luz": "Luz natural e artificial, ambiente bem iluminado.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "How did a cereal box just made everything on my counter more interesting?",
+          "duracao": 6.3
+        },
+        {
+          "id": 2,
+          "inicio": 6.3,
+          "fim": 16.5,
+          "papel": "pessoa",
+          "descricao": "A mulher continua segurando a caixa de cereal e explica que, ao ver um objeto comum em uma solicitação de foto paga, você começa a notar o que já está ao seu redor, como garrafas e embalagens.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher de pele clara, cabelos castanhos escuros e cacheados presos em um rabo de cavalo, vestindo uma camiseta amarela clara. Idade aparente: 30-40 anos."
+          },
+          "objetos": [
+            "caixa de cereal",
+            "garrafa",
+            "embalagens"
+          ],
+          "enquadramento": "close",
+          "camera": "selfie",
+          "movimento": "Câmera fixa, mulher fala olhando para a câmera.",
+          "ambiente": "Cozinha com bancadas claras, armários brancos e eletrodomésticos de aço inoxidável. Há uma garrafa verde e uma fruteira ao fundo.",
+          "luz": "Luz natural e artificial, ambiente bem iluminado.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "Because once you see an everyday object in a paid photo request, you start noticing what's already around you. The bottle, the packaging, things you normally walk straight past.",
+          "duracao": 10.2
+        },
+        {
+          "id": 3,
+          "inicio": 16.5,
+          "fim": 30,
+          "papel": "demonstracao",
+          "descricao": "A mulher explica como o aplicativo SnapTask funciona: ele mostra missões disponíveis e as fotos necessárias. Se a foto for aprovada, o dinheiro vai para a conta do usuário.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher de pele clara, cabelos castanhos escuros e cacheados presos em um rabo de cavalo, vestindo uma camiseta amarela clara. Idade aparente: 30-40 anos."
+          },
+          "objetos": [
+            "caixa de cereal"
+          ],
+          "enquadramento": "close",
+          "camera": "selfie",
+          "movimento": "Câmera fixa, mulher fala olhando para a câmera.",
+          "ambiente": "Cozinha com bancadas claras, armários brancos e eletrodomésticos de aço inoxidável. Há uma garrafa verde e uma fruteira ao fundo.",
+          "luz": "Luz natural e artificial, ambiente bem iluminado.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "SnapTask shows you the available missions and the photo each one needs. Find a match, follow the brief, and submit your shot for review. If it's approved, the reward goes into your balance.",
+          "duracao": 13.5
+        },
+        {
+          "id": 4,
+          "inicio": 30,
+          "fim": 36.564,
+          "papel": "encerramento",
+          "descricao": "A mulher convida o espectador a tocar em 'Saiba mais' e a olhar ao redor da cozinha, sugerindo que o aplicativo pode mudar a forma como eles veem os objetos do dia a dia. Ela sorri e olha para o lado, como se estivesse procurando por objetos.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher de pele clara, cabelos castanhos escuros e cacheados presos em um rabo de cavalo, vestindo uma camiseta amarela clara. Idade aparente: 30-40 anos."
+          },
+          "objetos": [
+            "caixa de cereal"
+          ],
+          "enquadramento": "close",
+          "camera": "selfie",
+          "movimento": "Câmera fixa, mulher fala olhando para a câmera e depois vira a cabeça para o lado, olhando ao redor da cozinha.",
+          "ambiente": "Cozinha com bancadas claras, armários brancos e eletrodomésticos de aço inoxidável. Há uma garrafa verde e uma fruteira ao fundo.",
+          "luz": "Luz natural e artificial, ambiente bem iluminado.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "Tap learn more, then take another look around your kitchen.",
+          "duracao": 6.56
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:20:21.845Z"
+    },
+    "AD06 - SnapTask - The Photo You Would Never Post.mp4": {
+      "arquivo": "AD06 - SnapTask - The Photo You Would Never Post.mp4",
+      "digital": "22621959-1794869618067",
+      "duracao": 34.22,
+      "largura": 496,
+      "altura": 864,
+      "resumo": "O vídeo mostra um homem explicando como o aplicativo SnapTask permite que os usuários ganhem dinheiro tirando fotos de objetos comuns, seguindo instruções específicas de ângulo e iluminação. Ele enfatiza que fotos que normalmente não seriam postadas podem ser valiosas para as missões do aplicativo.",
+      "estrutura": "gancho → pessoa → objeto → pessoa → encerramento",
+      "idioma_fala": "inglês",
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 10.4,
+          "papel": "gancho",
+          "descricao": "Um homem de camisa azul, em um ambiente interno bem iluminado, segura um carregador de celular branco e fala diretamente para a câmera, explicando que fotos simples podem ser exatamente o que uma missão pede.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Homem caucasiano, cerca de 25-35 anos, cabelo castanho claro, camisa social azul escura."
+          },
+          "objetos": [
+            "carregador de celular"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "câmera fixa, o homem gesticula levemente com a mão que segura o carregador.",
+          "ambiente": "Sala de estar/escritório, com paredes claras, sofá cinza e janela ao fundo.",
+          "luz": "Luz natural clara vinda de uma janela.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "The photo you'd never post could be exactly what a mission asks for. A plain object, clear lighting, the requested angle.",
+          "duracao": 10.4
+        },
+        {
+          "id": 2,
+          "inicio": 10.4,
+          "fim": 16.9,
+          "papel": "pessoa",
+          "descricao": "O homem continua a falar, agora em um ambiente diferente, explicando que no SnapTask, o briefing da missão detalha o que a foto precisa mostrar.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Homem caucasiano, cerca de 25-35 anos, cabelo castanho claro, camisa social azul escura."
+          },
+          "objetos": [
+            "carregador de celular"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "câmera fixa, o homem gesticula levemente com a mão que segura o carregador.",
+          "ambiente": "Sala de estar/escritório, com paredes claras, estante branca e janela ao fundo.",
+          "luz": "Luz natural clara vinda de uma janela.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "You don't have to guess what someone wants. On SnapTask, the mission brief tells you what the photo needs to show.",
+          "duracao": 6.5
+        },
+        {
+          "id": 3,
+          "inicio": 16.9,
+          "fim": 27.4,
+          "papel": "resultado",
+          "descricao": "O homem retorna ao primeiro ambiente, explicando o processo de seguir as instruções, tirar a foto, submeter para revisão e receber a recompensa se aprovada.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Homem caucasiano, cerca de 25-35 anos, cabelo castanho claro, camisa social azul escura."
+          },
+          "objetos": [
+            "carregador de celular"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "câmera fixa, o homem gesticula levemente com a mão que segura o carregador.",
+          "ambiente": "Sala de estar/escritório, com paredes claras, sofá cinza e janela ao fundo.",
+          "luz": "Luz natural clara vinda de uma janela.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "Follow those instructions, take your own photo and submit it for review. If it meets the requirements and gets approved, the reward is added to your balance.",
+          "duracao": 10.5
+        },
+        {
+          "id": 4,
+          "inicio": 27.4,
+          "fim": 34.2,
+          "papel": "encerramento",
+          "descricao": "O homem incentiva o espectador a tocar em 'Saiba Mais' e procurar uma missão, sugerindo que eles já podem ter o objeto certo para uma foto.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Homem caucasiano, cerca de 25-35 anos, cabelo castanho claro, camisa social azul escura."
+          },
+          "objetos": [
+            "carregador de celular"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "câmera fixa, o homem gesticula levemente com a mão que segura o carregador.",
+          "ambiente": "Sala de estar/escritório, com paredes claras, sofá cinza e janela ao fundo.",
+          "luz": "Luz natural clara vinda de uma janela.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "Tap learn more and look at a mission. You might already have the right subject.",
+          "duracao": 6.8
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:20:40.686Z"
+    },
+    "AD07 - SnapTask - Why Would AI Need That.mp4": {
+      "arquivo": "AD07 - SnapTask - Why Would AI Need That.mp4",
+      "digital": "35684932-1794869623965",
+      "duracao": 32.81,
+      "largura": 496,
+      "altura": 864,
+      "resumo": "O vídeo apresenta o SnapTask, um aplicativo que permite aos usuários tirar fotos de objetos comuns para treinar inteligência artificial e ganhar recompensas. A narrativa se desenrola com uma mulher explicando o conceito e os benefícios do aplicativo, usando uma caixa de cereal como exemplo.",
+      "estrutura": "gancho → pessoa → demonstração → resultado → encerramento",
+      "idioma_fala": "inglês",
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 10.4,
+          "papel": "gancho",
+          "descricao": "Uma mulher sorridente, com cabelo castanho e vestindo um moletom cinza, segura uma caixa de cereal vazia na cozinha. Ela explica que a IA aprende com imagens do mundo real, incluindo objetos comuns em ambientes cotidianos.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher de cabelo castanho, vestindo moletom cinza, na faixa dos 30-40 anos."
+          },
+          "objetos": [
+            "caixa de cereal"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "câmera fixa, sujeito parado",
+          "ambiente": "cozinha com armários brancos e bancada de granito",
+          "luz": "luz natural brilhante",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "AI can generate a spaceship. So why would it need a photo of this? Because visual AI also learns from real-world images, including ordinary objects in ordinary settings.",
+          "duracao": 10.4
+        },
+        {
+          "id": 2,
+          "inicio": 10.4,
+          "fim": 25.9,
+          "papel": "demonstracao",
+          "descricao": "A mulher continua explicando o funcionamento do SnapTask: o usuário verifica as solicitações disponíveis, tira fotos seguindo as instruções e as envia para revisão. Se aprovada, a recompensa é adicionada ao saldo do SnapTask.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher de cabelo castanho, vestindo moletom cinza, na faixa dos 30-40 anos."
+          },
+          "objetos": [
+            "caixa de cereal"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "câmera fixa, sujeito parado",
+          "ambiente": "cozinha com armários brancos e bancada de granito",
+          "luz": "luz natural brilhante",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "That's the idea behind SnapTasks photo missions. You check an available request, see exactly what it needs, and take your own photo following the instructions. Submit it for review. If it's approved, the listed reward goes into your SnapTask balance.",
+          "duracao": 15.5
+        },
+        {
+          "id": 3,
+          "inicio": 25.9,
+          "fim": 32.8,
+          "papel": "encerramento",
+          "descricao": "A mulher conclui que, de repente, uma caixa de cereal se torna mais interessante com o SnapTask. Ela incentiva o espectador a tocar em 'Saiba Mais' para ver as missões.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher de cabelo castanho, vestindo moletom cinza, na faixa dos 30-40 anos."
+          },
+          "objetos": [
+            "caixa de cereal"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "câmera fixa, sujeito parado",
+          "ambiente": "cozinha com armários brancos e bancada de granito",
+          "luz": "luz natural brilhante",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "Tap Learn More to see missions",
+          "fala": "Suddenly, a cereal box is a little more interesting. Tap Learn More to see missions.",
+          "duracao": 6.9
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:20:59.076Z"
+    },
+    "AD08 - SnapTask - Right Object Wrong Photo.mp4": {
+      "arquivo": "AD08 - SnapTask - Right Object Wrong Photo.mp4",
+      "digital": "30460840-1794869630132",
+      "duracao": 32.98,
+      "largura": 496,
+      "altura": 864,
+      "resumo": "O vídeo apresenta o aplicativo SnapTask, que ajuda os usuários a tirar fotos corretas para missões, fornecendo instruções detalhadas sobre o que a foto precisa incluir. O aplicativo garante que as fotos sejam aprovadas, e o usuário é recompensado.",
+      "estrutura": "gancho → pessoa → demonstração → resultado → encerramento",
+      "idioma_fala": "inglês",
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 3,
+          "papel": "gancho",
+          "descricao": "Um homem segura uma garrafa de água verde e fala sobre o problema de ter o objeto certo, mas a foto errada.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Homem caucasiano, cerca de 30-40 anos, cabelo escuro e barba, camiseta verde oliva."
+          },
+          "objetos": [
+            "garrafa de água verde"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "nenhum",
+          "ambiente": "cozinha/sala de jantar com mesa de madeira, janela e plantas",
+          "luz": "natural, brilhante",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "Right object, wrong photo. Here's how that happens.",
+          "duracao": 3
+        },
+        {
+          "id": 2,
+          "inicio": 3,
+          "fim": 17.5,
+          "papel": "pessoa",
+          "descricao": "O homem explica que, embora se encontre o objeto certo, o briefing pode especificar detalhes como ângulo, posição ou fundo. Ele enfatiza que o SnapTask mostra o que a foto precisa incluir.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Homem caucasiano, cerca de 30-40 anos, cabelo escuro e barba, camiseta verde oliva."
+          },
+          "objetos": [
+            "garrafa de água verde"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "o homem gesticula com a garrafa",
+          "ambiente": "cozinha/sala de jantar com mesa de madeira, janela e plantas",
+          "luz": "natural, brilhante",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "You find the bottle a mission asks for, but the brief might also specify the angle, position or background. That's the detail you want to catch before you take the picture. SnapTask shows you what the photo needs to include.",
+          "duracao": 14.5
+        },
+        {
+          "id": 3,
+          "inicio": 17.5,
+          "fim": 27.5,
+          "papel": "demonstracao",
+          "descricao": "O homem instrui a seguir as instruções do aplicativo, tirar a foto e enviá-la para revisão. Ele explica que, se aprovada, a recompensa é adicionada ao saldo do usuário.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Homem caucasiano, cerca de 30-40 anos, cabelo escuro e barba, camiseta verde oliva."
+          },
+          "objetos": [
+            "garrafa de água verde"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "o homem gesticula com a garrafa",
+          "ambiente": "cozinha/sala de jantar com mesa de madeira, janela e plantas",
+          "luz": "natural, brilhante",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "Follow those instructions, take your shot and submit it for review. If it's approved, the reward goes into your balance.",
+          "duracao": 10
+        },
+        {
+          "id": 4,
+          "inicio": 27.5,
+          "fim": 32.984,
+          "papel": "encerramento",
+          "descricao": "O homem convida o espectador a tocar em 'Saiba mais' para abrir uma missão, começar com o briefing e depois tirar a foto.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Homem caucasiano, cerca de 30-40 anos, cabelo escuro e barba, camiseta verde oliva."
+          },
+          "objetos": [
+            "garrafa de água verde"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "o homem gesticula com a garrafa",
+          "ambiente": "cozinha/sala de jantar com mesa de madeira, janela e plantas",
+          "luz": "natural, brilhante",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "Tap learn more and open a mission. Start with the brief, then take the shot.",
+          "duracao": 5.48
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:21:14.259Z"
+    },
+    "AD09 - SnapTask - Look Next to You.mp4": {
+      "arquivo": "AD09 - SnapTask - Look Next to You.mp4",
+      "digital": "34597512-1794869636556",
+      "duracao": 35.31,
+      "largura": 496,
+      "altura": 864,
+      "resumo": "Uma mulher apresenta o aplicativo SnapTask, que permite aos usuários ganhar dinheiro tirando fotos de objetos do dia a dia. Ela incentiva os espectadores a verificar as missões disponíveis e enviar suas fotos para aprovação e recompensa.",
+      "estrutura": "gancho → pessoa → objeto → demonstração → resultado → encerramento",
+      "idioma_fala": "inglês",
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 10.4,
+          "papel": "gancho",
+          "descricao": "Uma mulher sorridente, com cabelo loiro preso em um rabo de cavalo, camiseta branca e calça preta, segura uma caixa de cereal azul com muesli e mirtilos. Ela está sentada em uma mesa de madeira com um jogo americano de palha e uma garrafa de vidro com água. Ela fala diretamente para a câmera, convidando o espectador a olhar ao redor e notar objetos do dia a dia.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher, cabelo loiro preso, camiseta branca, calça preta, faixa etária 25-35 anos."
+          },
+          "objetos": [
+            "caixa de cereal",
+            "garrafa de água",
+            "mesa de madeira",
+            "jogo americano de palha"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "câmera fixa, pessoa gesticula levemente",
+          "ambiente": "sala de estar/jantar, com luz natural clara",
+          "luz": "clara e natural",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "Quick. Look at the table next to you. A bottle, some packaging, something you haven't noticed all day.",
+          "duracao": 10.4
+        },
+        {
+          "id": 2,
+          "inicio": 10.4,
+          "fim": 20.3,
+          "papel": "demonstracao",
+          "descricao": "A mulher continua segurando a caixa de cereal e falando para a câmera. Ela explica que esses objetos do dia a dia são o tipo de coisa que as missões do SnapTask pedem para fotografar. Ela convida o espectador a verificar as missões atuais para ver se já tem um objeto que corresponda.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher, cabelo loiro preso, camiseta branca, calça preta, faixa etária 25-35 anos."
+          },
+          "objetos": [
+            "caixa de cereal",
+            "garrafa de água",
+            "mesa de madeira",
+            "jogo americano de palha"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "câmera fixa, pessoa gesticula levemente",
+          "ambiente": "sala de estar/jantar, com luz natural clara",
+          "luz": "clara e natural",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "That's the kind of everyday object a SnapTask photo mission might ask for. Check the current missions and see if you already have a match.",
+          "duracao": 9.9
+        },
+        {
+          "id": 3,
+          "inicio": 20.3,
+          "fim": 30.2,
+          "papel": "resultado",
+          "descricao": "A mulher continua segurando a caixa de cereal e falando para a câmera. Ela detalha o processo: o 'brief' mostra o que e como fotografar, depois o usuário tira a foto e a submete para revisão. Se aprovada, a recompensa é adicionada ao saldo do usuário.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher, cabelo loiro preso, camiseta branca, calça preta, faixa etária 25-35 anos."
+          },
+          "objetos": [
+            "caixa de cereal",
+            "garrafa de água",
+            "mesa de madeira",
+            "jogo americano de palha"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "câmera fixa, pessoa gesticula levemente",
+          "ambiente": "sala de estar/jantar, com luz natural clara",
+          "luz": "clara e natural",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "The brief shows you what to photograph and how. Then take your shot and submit it for review. If it's approved, the reward is added to your balance.",
+          "duracao": 9.9
+        },
+        {
+          "id": 4,
+          "inicio": 30.2,
+          "fim": 35.3,
+          "papel": "encerramento",
+          "descricao": "A mulher sorri e fala para a câmera, incentivando o espectador a tocar em 'Saiba Mais' e sugere que o próximo objeto a ser fotografado pode já estar ao alcance.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher, cabelo loiro preso, camiseta branca, calça preta, faixa etária 25-35 anos."
+          },
+          "objetos": [
+            "caixa de cereal",
+            "garrafa de água",
+            "mesa de madeira",
+            "jogo americano de palha"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "câmera fixa, pessoa gesticula levemente",
+          "ambiente": "sala de estar/jantar, com luz natural clara",
+          "luz": "clara e natural",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "Tap learn more. Your next photo subject could already be within reach.",
+          "duracao": 5.1
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:21:36.632Z"
+    },
+    "AD10 - SnapTask - The Approval Part.mp4": {
+      "arquivo": "AD10 - SnapTask - The Approval Part.mp4",
+      "digital": "32954987-1794869641616",
+      "duracao": 35.48,
+      "largura": 496,
+      "altura": 864,
+      "resumo": "O vídeo apresenta o aplicativo SnapTask, que recompensa os usuários por fotos que correspondam a missões específicas e passem por um processo de revisão. O narrador explica o processo de submissão e aprovação das fotos para receber a recompensa.",
+      "estrutura": "gancho → pessoa → demonstração → encerramento",
+      "idioma_fala": "inglês",
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 10.3,
+          "papel": "gancho",
+          "descricao": "Um homem de meia-idade, vestindo uma camisa polo azul, segura uma caneca vermelha de café e fala diretamente para a câmera, questionando o que é necessário para ser recompensado em aplicativos de fotos.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Homem de meia-idade, cabelo escuro, camisa polo azul clara."
+          },
+          "objetos": [
+            "caneca de café vermelha"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "câmera fixa, sujeito parado",
+          "ambiente": "cozinha com armários brancos e bancada de granito",
+          "luz": "iluminação clara e uniforme",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "The first thing I'd check in a get rewarded for photos app, what actually has to happen before the reward gets credited?",
+          "duracao": 10.3
+        },
+        {
+          "id": 2,
+          "inicio": 10.3,
+          "fim": 20.2,
+          "papel": "pessoa",
+          "descricao": "O homem continua a falar, explicando que no SnapTask, a foto deve corresponder à missão e passar por revisão. Ele menciona que o usuário vê o objeto, as instruções e a recompensa antes de enviar.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Homem de meia-idade, cabelo escuro, camisa polo azul clara."
+          },
+          "objetos": [
+            "caneca de café vermelha"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "câmera fixa, sujeito parado",
+          "ambiente": "cozinha com armários brancos e bancada de granito",
+          "luz": "iluminação clara e uniforme",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "With SnapTask, your photo has to match the mission and pass review. You see the object, instructions, and listed reward before you submit.",
+          "duracao": 9.9
+        },
+        {
+          "id": 3,
+          "inicio": 20.2,
+          "fim": 30.2,
+          "papel": "demonstracao",
+          "descricao": "O homem descreve o processo: tirar a foto solicitada, enviá-la para revisão e, se aprovada, a recompensa é creditada no saldo do SnapTask.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Homem de meia-idade, cabelo escuro, camisa polo azul clara."
+          },
+          "objetos": [
+            "caneca de café vermelha"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "câmera fixa, sujeito parado",
+          "ambiente": "cozinha com armários brancos e bancada de granito",
+          "luz": "iluminação clara e uniforme",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "Then you take the requested photo and send it for review. If it's approved, that reward goes into your SnapTask balance.",
+          "duracao": 10
+        },
+        {
+          "id": 4,
+          "inicio": 30.2,
+          "fim": 35.481,
+          "papel": "encerramento",
+          "descricao": "O homem convida o espectador a tocar em 'Saiba mais' para ver o que uma missão realmente pede antes de decidir, encerrando o vídeo.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Homem de meia-idade, cabelo escuro, camisa polo azul clara."
+          },
+          "objetos": [
+            "caneca de café vermelha"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "câmera fixa, sujeito parado",
+          "ambiente": "cozinha com armários brancos e bancada de granito",
+          "luz": "iluminação clara e uniforme",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": null,
+          "fala": "Want to see what a mission actually asks for? Tap learn more and take a look before you decide.",
+          "duracao": 5.28
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:21:51.645Z"
+    },
+    "SnapTask_Codex_C01_maca.mp4": {
+      "arquivo": "SnapTask_Codex_C01_maca.mp4",
+      "digital": "12932650-1794869553024",
+      "duracao": 15,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "O vídeo mostra como uma maçã mordida, que seria jogada fora, pode gerar dinheiro ao ser fotografada para o aplicativo SnapTask. A usuária tira a foto, envia e recebe a aprovação e o pagamento, incentivando outros a fazer o mesmo.",
+      "estrutura": "gancho → pessoa → celular → objeto → celular → resultado → encerramento",
+      "idioma_fala": "inglês",
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 1.4,
+          "papel": "gancho",
+          "descricao": "Uma mão joga uma maçã mordida no lixo. A câmera está apontada para baixo, mostrando os pés da pessoa e a lixeira.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Pés de uma pessoa com sandálias cinzas e calça escura."
+          },
+          "objetos": [
+            "maçã mordida",
+            "lixeira",
+            "piso de madeira"
+          ],
+          "enquadramento": "aberto",
+          "camera": "fixa",
+          "movimento": "A mão joga a maçã na lixeira.",
+          "ambiente": "Cozinha, perto de uma lixeira.",
+          "luz": "Luz ambiente clara.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "BITTEN",
+          "fala": "This bitten apple was headed for the trash.",
+          "duracao": 1.4
+        },
+        {
+          "id": 2,
+          "inicio": 1.4,
+          "fim": 2.9,
+          "papel": "pessoa",
+          "descricao": "Uma mulher sorri para a câmera enquanto segura a maçã mordida. Ela está com o cabelo preso e usa um moletom cinza.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher jovem, cabelo castanho preso em coque, sardas, moletom cinza."
+          },
+          "objetos": [
+            "maçã mordida"
+          ],
+          "enquadramento": "close",
+          "camera": "selfie",
+          "movimento": "A mulher sorri e olha para a câmera.",
+          "ambiente": "Interior, possivelmente uma cozinha ou sala.",
+          "luz": "Luz ambiente clara.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "FOR",
+          "fala": null,
+          "duracao": 1.5
+        },
+        {
+          "id": 3,
+          "inicio": 2.9,
+          "fim": 5.8,
+          "papel": "celular",
+          "descricao": "Uma mão segura um celular mostrando o aplicativo SnapTask. O aplicativo pede uma foto de uma maçã em um balcão de cozinha e mostra uma recompensa estimada de $2.40. A maçã mordida está no balcão ao fundo.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma pessoa segurando o celular."
+          },
+          "objetos": [
+            "celular",
+            "maçã mordida",
+            "balcão de cozinha"
+          ],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "A mão segura o celular e o dedo rola a tela.",
+          "ambiente": "Cozinha, com balcão de granito e armários brancos.",
+          "luz": "Luz ambiente clara.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "SNAPTASK\nPHOTO",
+          "fala": "Then SnapTask asked for a photo.",
+          "duracao": 2.9
+        },
+        {
+          "id": 4,
+          "inicio": 5.8,
+          "fim": 6.8,
+          "papel": "objeto",
+          "descricao": "Uma mão ajusta a posição da maçã mordida em um balcão de granito, preparando-a para a foto.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma pessoa."
+          },
+          "objetos": [
+            "maçã mordida",
+            "balcão de granito"
+          ],
+          "enquadramento": "close",
+          "camera": "fixa",
+          "movimento": "A mão move a maçã.",
+          "ambiente": "Cozinha, balcão de granito.",
+          "luz": "Luz ambiente clara.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "ANGLE",
+          "fala": "I checked the angle,",
+          "duracao": 1
+        },
+        {
+          "id": 5,
+          "inicio": 6.8,
+          "fim": 9.9,
+          "papel": "celular",
+          "descricao": "Uma mão segura um celular, mostrando a interface da câmera. A maçã mordida está no centro da tela, pronta para ser fotografada. A pessoa toca no botão de captura.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma pessoa segurando o celular."
+          },
+          "objetos": [
+            "celular",
+            "maçã mordida",
+            "balcão de granito"
+          ],
+          "enquadramento": "tela",
+          "camera": "traseira na mao",
+          "movimento": "A mão segura o celular e o dedo toca na tela.",
+          "ambiente": "Cozinha, com balcão de granito e armários brancos ao fundo.",
+          "luz": "Luz ambiente clara.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "TOOK\nAND\nWHEN",
+          "fala": "took the shot and submitted it.",
+          "duracao": 3.1
+        },
+        {
+          "id": 6,
+          "inicio": 9.9,
+          "fim": 11.4,
+          "papel": "resultado",
+          "descricao": "Uma mão segura o celular mostrando o aplicativo SnapTask com a mensagem \"Nice shot. Mission approved.\" e o valor de $2.40 adicionado ao saldo.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma pessoa segurando o celular."
+          },
+          "objetos": [
+            "celular"
+          ],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "A mão segura o celular.",
+          "ambiente": "Cozinha, com balcão de granito e armários brancos ao fundo.",
+          "luz": "Luz ambiente clara.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "IN",
+          "fala": "When approved, 240 appeared in my balance.",
+          "duracao": 1.5
+        },
+        {
+          "id": 7,
+          "inicio": 11.4,
+          "fim": 15,
+          "papel": "encerramento",
+          "descricao": "A mulher sorri para a câmera enquanto segura o celular, que ainda mostra a tela de aprovação do SnapTask. Ela pisca e sorri, incentivando o espectador.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher jovem, cabelo castanho preso em coque, sardas, moletom cinza."
+          },
+          "objetos": [
+            "celular"
+          ],
+          "enquadramento": "close",
+          "camera": "selfie",
+          "movimento": "A mulher sorri e pisca para a câmera.",
+          "ambiente": "Interior, possivelmente uma cozinha ou sala.",
+          "luz": "Luz ambiente clara.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "TAP\nAND\nIN",
+          "fala": "Tap learn more and see what's needed in your home.",
+          "duracao": 3.6
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:11:13.938Z"
+    },
+    "SnapTask_Codex_C02_torradeira.mp4": {
+      "arquivo": "SnapTask_Codex_C02_torradeira.mp4",
+      "digital": "15687040-1794869556213",
+      "duracao": 22.29,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "O vídeo mostra como um torradeira velha e amassada, que iria para o lixo, se transforma em uma oportunidade de ganhar dinheiro usando o aplicativo SnapTask. A usuária tira uma foto do objeto e recebe $18 após a aprovação da missão.",
+      "estrutura": "objeto → pessoa → celular → demonstração → resultado → encerramento",
+      "idioma_fala": "inglês",
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 1.7,
+          "papel": "objeto",
+          "descricao": "Uma mão segura uma torradeira amassada sobre uma lixeira preta. A torradeira é de metal prateado e tem um amassado visível na lateral. A cozinha tem bancadas de granito e armários de madeira.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma pessoa de pele clara."
+          },
+          "objetos": [
+            "torradeira",
+            "lixeira"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "A mão segura a torradeira sobre a lixeira.",
+          "ambiente": "Cozinha com bancadas de granito e armários de madeira.",
+          "luz": "Luz natural e artificial, ambiente bem iluminado.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "THIS DENTED OLD TOASTER WAS HEADED FOR THE TRASH",
+          "fala": "This dented old toaster was headed for the trash",
+          "duracao": 1.7
+        },
+        {
+          "id": 2,
+          "inicio": 1.7,
+          "fim": 3.7,
+          "papel": "pessoa",
+          "descricao": "Uma mulher sorridente, com cabelos ruivos cacheados, segura a torradeira amassada ao lado do rosto, como se estivesse tirando uma selfie. Ela está na mesma cozinha.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher jovem, cabelos ruivos cacheados, pele clara, vestindo camiseta azul escura."
+          },
+          "objetos": [
+            "torradeira"
+          ],
+          "enquadramento": "close",
+          "camera": "selfie",
+          "movimento": "A mulher sorri para a câmera enquanto segura a torradeira.",
+          "ambiente": "Cozinha com bancadas de granito e armários de madeira.",
+          "luz": "Luz natural e artificial, ambiente bem iluminado.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "UNTIL SNAPTASK SHOWED ME AN $18 MISSION",
+          "fala": "until SnapTask showed me an $18 mission",
+          "duracao": 2
+        },
+        {
+          "id": 3,
+          "inicio": 3.7,
+          "fim": 8.7,
+          "papel": "celular",
+          "descricao": "Uma mão segura um celular que exibe o aplicativo SnapTask. A tela mostra uma missão para fotografar uma torradeira em uma bancada de cozinha, com uma recompensa de $18. A imagem no aplicativo é da mesma torradeira amassada.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma pessoa de pele clara segurando um smartphone."
+          },
+          "objetos": [
+            "celular",
+            "torradeira (na tela do celular)"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "A mão segura o celular. A tela do celular mostra o aplicativo SnapTask.",
+          "ambiente": "Cozinha com bancadas de granito e armários de madeira.",
+          "luz": "Luz natural e artificial, ambiente bem iluminado.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "ASKING FOR A PHOTO OF THAT EXACT THING.",
+          "fala": "asking for a photo of that exact thing.",
+          "duracao": 5
+        },
+        {
+          "id": 4,
+          "inicio": 8.7,
+          "fim": 15.6,
+          "papel": "demonstracao",
+          "descricao": "A mão coloca a torradeira amassada na bancada da cozinha. Em seguida, a cena mostra a tela do celular com a câmera aberta, alinhando a torradeira na bancada com as diretrizes do aplicativo para tirar a foto. A mão toca o botão para tirar a foto e depois para revisar.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma pessoa de pele clara."
+          },
+          "objetos": [
+            "torradeira",
+            "celular"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "A mão coloca a torradeira na bancada e depois interage com o celular para tirar a foto.",
+          "ambiente": "Cozinha com bancadas de granito e armários de madeira.",
+          "luz": "Luz natural e artificial, ambiente bem iluminado.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "THE APP SHOWED ME THE POSITION AND ANGLE. I PLACED THE TOASTER ON THE COUNTER, TOOK THE PHOTO AND SUBMITTED IT FOR REVIEW.",
+          "fala": "The app showed me the position and angle. I placed the toaster on the counter, took the photo and submitted it for review.",
+          "duracao": 6.9
+        },
+        {
+          "id": 5,
+          "inicio": 15.6,
+          "fim": 19.8,
+          "papel": "resultado",
+          "descricao": "A tela do celular mostra a aprovação da missão no aplicativo SnapTask, com a mensagem \"Nice shot. Mission approved.\" e o acréscimo de $18 ao saldo da usuária, que agora é de $252.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma pessoa de pele clara segurando um smartphone."
+          },
+          "objetos": [
+            "celular"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "A mão segura o celular. A tela do celular mostra a aprovação da missão.",
+          "ambiente": "Cozinha com bancadas de granito e armários de madeira.",
+          "luz": "Luz natural e artificial, ambiente bem iluminado.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "WHEN IT WAS APPROVED, THE $18 APPEARED IN MY BALANCE. TAP LEARN MORE",
+          "fala": "When it was approved, the $18 appeared in my balance. Tap learn more",
+          "duracao": 4.2
+        },
+        {
+          "id": 6,
+          "inicio": 19.8,
+          "fim": 22.291666666666668,
+          "papel": "encerramento",
+          "descricao": "A mulher sorridente da cena anterior reaparece, segurando o celular que exibe a aprovação da missão e o saldo atualizado. Ela sorri e faz um gesto de 'ok' com a mão.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher jovem, cabelos ruivos cacheados, pele clara, vestindo camiseta azul escura."
+          },
+          "objetos": [
+            "celular"
+          ],
+          "enquadramento": "close",
+          "camera": "selfie",
+          "movimento": "A mulher sorri para a câmera e faz um gesto de 'ok' com a mão.",
+          "ambiente": "Cozinha com bancadas de granito e armários de madeira.",
+          "luz": "Luz natural e artificial, ambiente bem iluminado.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "AND SEE WHICH ITEM IN YOUR HOME IS BEING REQUESTED RIGHT NOW.",
+          "fala": "and see which item in your home is being requested right now.",
+          "duracao": 2.49
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:22:09.309Z"
+    },
+    "SnapTask_Codex_C03_relogio.mp4": {
+      "arquivo": "SnapTask_Codex_C03_relogio.mp4",
+      "digital": "14838610-1794869561069",
+      "duracao": 18.5,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "O vídeo demonstra como o aplicativo SnapTask permite que os usuários ganhem dinheiro tirando fotos de objetos do cotidiano. A narrativa mostra uma mulher que ia jogar fora um relógio velho, mas descobre que o aplicativo precisa de uma foto desse item, ganhando dinheiro ao completar a 'missão'.",
+      "estrutura": "gancho → pessoa → celular → objeto → celular → resultado → encerramento",
+      "idioma_fala": "inglês",
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 1,
+          "papel": "gancho",
+          "descricao": "Uma mão segura um relógio de pulso antigo e riscado sobre uma lixeira de metal, prestes a jogá-lo fora.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma pessoa adulta, com pele clara e unhas curtas."
+          },
+          "objetos": [
+            "relógio de pulso",
+            "lixeira"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "mão move o relógio levemente",
+          "ambiente": "cozinha",
+          "luz": "luz natural e artificial",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "THIS",
+          "fala": "This scratched old wristwatch was headed for the trash",
+          "duracao": 1
+        },
+        {
+          "id": 2,
+          "inicio": 1,
+          "fim": 3.8,
+          "papel": "pessoa",
+          "descricao": "Uma mulher sorridente, de óculos, segura o relógio de pulso riscado em primeiro plano, olhando para a câmera.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher adulta, cabelos grisalhos curtos, óculos de aro marrom, blusa azul escura."
+          },
+          "objetos": [
+            "relógio de pulso"
+          ],
+          "enquadramento": "close",
+          "camera": "selfie",
+          "movimento": "mulher sorri e segura o relógio",
+          "ambiente": "interior de casa",
+          "luz": "luz natural",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "WRISTWATCH TRASH",
+          "fala": "until SnapTask showed me a $6 mission",
+          "duracao": 2.8
+        },
+        {
+          "id": 3,
+          "inicio": 3.8,
+          "fim": 8.9,
+          "papel": "celular",
+          "descricao": "Uma mão segura um celular mostrando o aplicativo SnapTask, que exibe uma 'missão' para fotografar um relógio de pulso em uma mesa, com recompensa de $6.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma pessoa adulta, com pele clara."
+          },
+          "objetos": [
+            "celular",
+            "relógio de pulso"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "mão segura o celular",
+          "ambiente": "mesa de madeira em uma cozinha/sala de jantar",
+          "luz": "luz natural",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "MISSION APP",
+          "fala": "asking for a photo of that exact thing. The app showed me the position and angle.",
+          "duracao": 5.1
+        },
+        {
+          "id": 4,
+          "inicio": 8.9,
+          "fim": 10.8,
+          "papel": "objeto",
+          "descricao": "Uma mão posiciona o relógio de pulso sobre uma mesa de madeira, alinhando-o para a foto.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma pessoa adulta, com pele clara."
+          },
+          "objetos": [
+            "relógio de pulso",
+            "mesa de madeira"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "mão posiciona o relógio",
+          "ambiente": "mesa de madeira em uma cozinha/sala de jantar",
+          "luz": "luz natural",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "THE",
+          "fala": "I placed the watch on the table,",
+          "duracao": 1.9
+        },
+        {
+          "id": 5,
+          "inicio": 10.8,
+          "fim": 13.9,
+          "papel": "celular",
+          "descricao": "Uma mão segura um celular, mostrando a interface da câmera com o relógio de pulso enquadrado para a foto. A mão toca o botão para tirar a foto.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma pessoa adulta, com pele clara."
+          },
+          "objetos": [
+            "celular",
+            "relógio de pulso"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "mão segura o celular e toca a tela",
+          "ambiente": "mesa de madeira em uma cozinha/sala de jantar",
+          "luz": "luz natural",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "PHOTO WAS",
+          "fala": "took the photo and submitted it for review.",
+          "duracao": 3.1
+        },
+        {
+          "id": 6,
+          "inicio": 13.9,
+          "fim": 15.8,
+          "papel": "resultado",
+          "descricao": "Uma mão segura um celular, mostrando a tela do aplicativo SnapTask com a mensagem de 'missão aprovada' e um crédito de $6 adicionado ao saldo do usuário.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma pessoa adulta, com pele clara."
+          },
+          "objetos": [
+            "celular"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "mão segura o celular",
+          "ambiente": "mesa de madeira em uma cozinha/sala de jantar",
+          "luz": "luz natural",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "BALANCE LEARN",
+          "fala": "When it was approved, the $6 appeared in my balance.",
+          "duracao": 1.9
+        },
+        {
+          "id": 7,
+          "inicio": 15.8,
+          "fim": 18.5,
+          "papel": "encerramento",
+          "descricao": "A mulher sorridente, de óculos, segura o celular mostrando a tela de 'missão aprovada' e o saldo atualizado. Ela olha para a câmera com uma expressão feliz e surpresa.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher adulta, cabelos grisalhos curtos, óculos de aro marrom, blusa azul escura."
+          },
+          "objetos": [
+            "celular"
+          ],
+          "enquadramento": "close",
+          "camera": "selfie",
+          "movimento": "mulher sorri e segura o celular",
+          "ambiente": "interior de casa",
+          "luz": "luz natural",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "ITEM",
+          "fala": "Tap learn more and see which item in your home is being requested right now.",
+          "duracao": 2.7
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:12:05.084Z"
+    },
+    "SnapTask_Codex_C04_porta-retrato.mp4": {
+      "arquivo": "SnapTask_Codex_C04_porta-retrato.mp4",
+      "digital": "16332914-1794869564589",
+      "duracao": 20.17,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "O vídeo mostra como usar o aplicativo SnapTask para ganhar dinheiro tirando fotos de objetos comuns em casa. A usuária encontra uma moldura quebrada, vê uma missão no aplicativo pedindo uma foto exata desse item, tira a foto seguindo as instruções e recebe o pagamento.",
+      "estrutura": "objeto → pessoa → celular → demonstração → resultado → encerramento",
+      "idioma_fala": "inglês",
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 1.7,
+          "papel": "objeto",
+          "descricao": "Uma mão segura uma moldura de madeira com o vidro rachado, que está no chão de madeira. O texto 'CRACKED FRAME' aparece na tela.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma pessoa com calças azuis e meias brancas."
+          },
+          "objetos": [
+            "moldura de foto",
+            "chão de madeira"
+          ],
+          "enquadramento": "detalhe",
+          "camera": "fixa",
+          "movimento": "A mão move a moldura levemente.",
+          "ambiente": "Cozinha ou área de serviço, chão de madeira.",
+          "luz": "Luz ambiente clara.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "CRACKED FRAME",
+          "fala": "This cracked old picture frame was headed for the trash.",
+          "duracao": 1.7
+        },
+        {
+          "id": 2,
+          "inicio": 1.7,
+          "fim": 3.7,
+          "papel": "pessoa",
+          "descricao": "Uma mulher loira, sorrindo, segura a moldura rachada na frente do rosto. O texto 'TRASH? ARE YOU SERIOUS?' aparece na tela.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher loira, de meia-idade, vestindo um uniforme azul (scrubs)."
+          },
+          "objetos": [
+            "moldura de foto"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "A mulher move a moldura para o lado do rosto.",
+          "ambiente": "Cozinha, com armários brancos e bancada ao fundo.",
+          "luz": "Luz ambiente clara.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "TRASH? ARE YOU SERIOUS?",
+          "fala": "Are you serious?",
+          "duracao": 2
+        },
+        {
+          "id": 3,
+          "inicio": 3.7,
+          "fim": 8.8,
+          "papel": "celular",
+          "descricao": "Uma mão segura um iPhone mostrando o aplicativo SnapTask. A tela exibe uma missão para tirar uma foto de uma moldura em uma bancada, com recompensa de $7.00. A moldura rachada está na bancada ao lado do celular. O texto 'SNAPTASK SHOWED ME A $7 MISSION ASKING FOR A PHOTO OF THAT EXACT THING' aparece na tela.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma pessoa."
+          },
+          "objetos": [
+            "celular (iPhone)",
+            "moldura de foto",
+            "bancada de cozinha"
+          ],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "A mão segura o celular e o move levemente.",
+          "ambiente": "Cozinha, com bancada de granito e armários brancos ao fundo.",
+          "luz": "Luz ambiente clara.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "SNAPTASK SHOWED ME A $7 MISSION ASKING FOR A PHOTO OF THAT EXACT THING",
+          "fala": "Until SnapTask showed me a $7 mission asking for a photo of that exact thing.",
+          "duracao": 5.1
+        },
+        {
+          "id": 4,
+          "inicio": 8.8,
+          "fim": 11.9,
+          "papel": "demonstracao",
+          "descricao": "Uma mão posiciona a moldura rachada na bancada da cozinha. O texto 'THE APP SHOWED ME THE POSITION AND ANGLE. I PLACED THE FRAME ON THE COUNTER' aparece na tela.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma pessoa."
+          },
+          "objetos": [
+            "moldura de foto",
+            "bancada de cozinha"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "A mão posiciona a moldura.",
+          "ambiente": "Cozinha, com bancada de granito e armários brancos ao fundo.",
+          "luz": "Luz ambiente clara.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "THE APP SHOWED ME THE POSITION AND ANGLE. I PLACED THE FRAME ON THE COUNTER",
+          "fala": "The app showed me the position and angle. I placed the frame on the counter,",
+          "duracao": 3.1
+        },
+        {
+          "id": 5,
+          "inicio": 11.9,
+          "fim": 14.8,
+          "papel": "demonstracao",
+          "descricao": "Uma mão segura um iPhone na tela da câmera, mostrando a moldura rachada na bancada. O texto 'TOOK THE PHOTO AND SUBMITTED IT FOR REVIEW' aparece na tela.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma pessoa."
+          },
+          "objetos": [
+            "celular (iPhone)",
+            "moldura de foto",
+            "bancada de cozinha"
+          ],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "A mão segura o celular e o move levemente.",
+          "ambiente": "Cozinha, com bancada de granito e armários brancos ao fundo.",
+          "luz": "Luz ambiente clara.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "TOOK THE PHOTO AND SUBMITTED IT FOR REVIEW",
+          "fala": "took the photo and submitted it for review.",
+          "duracao": 2.9
+        },
+        {
+          "id": 6,
+          "inicio": 14.8,
+          "fim": 17,
+          "papel": "resultado",
+          "descricao": "Uma mão segura o iPhone com o aplicativo SnapTask, mostrando a mensagem 'Mission approved' e '+ $7.00' adicionados ao saldo. A moldura rachada ainda está na bancada ao lado. O texto 'WHEN IT WAS APPROVED, THE $7.00 APPEARED IN MY BALANCE' aparece na tela.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma pessoa."
+          },
+          "objetos": [
+            "celular (iPhone)",
+            "moldura de foto",
+            "bancada de cozinha"
+          ],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "A mão segura o celular e o move levemente.",
+          "ambiente": "Cozinha, com bancada de granito e armários brancos ao fundo.",
+          "luz": "Luz ambiente clara.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "WHEN IT WAS APPROVED, THE $7.00 APPEARED IN MY BALANCE",
+          "fala": "When it was approved, the $7 appeared in my balance.",
+          "duracao": 2.2
+        },
+        {
+          "id": 7,
+          "inicio": 17,
+          "fim": 20.166666666666668,
+          "papel": "encerramento",
+          "descricao": "A mulher sorridente segura o iPhone, que mostra o aplicativo SnapTask com o saldo atualizado. O texto 'TAP LEARN MORE AND SEE WHICH ITEM IN YOUR HOME IS BEING REQUESTED RIGHT NOW' aparece na tela.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher loira, de meia-idade, vestindo um uniforme azul (scrubs)."
+          },
+          "objetos": [
+            "celular (iPhone)"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "A mulher sorri e segura o celular.",
+          "ambiente": "Cozinha, com armários brancos e bancada ao fundo.",
+          "luz": "Luz ambiente clara.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "TAP LEARN MORE AND SEE WHICH ITEM IN YOUR HOME IS BEING REQUESTED RIGHT NOW",
+          "fala": "Tap learn more and see which item in your home is being requested right now.",
+          "duracao": 3.17
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:22:25.937Z"
+    },
+    "SnapTask_Codex_C05_galochas.mp4": {
+      "arquivo": "SnapTask_Codex_C05_galochas.mp4",
+      "digital": "17395618-1794869569120",
+      "duracao": 20.38,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "O anúncio mostra como um par de galochas sujas, que seriam jogadas fora, se tornam uma oportunidade de ganhar dinheiro usando o aplicativo SnapTask. A usuária tira uma foto das galochas seguindo as instruções do aplicativo e recebe $7 após a aprovação da missão.",
+      "estrutura": "objeto → pessoa → celular → demonstração → resultado → encerramento",
+      "idioma_fala": "inglês",
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 1.9,
+          "papel": "objeto",
+          "descricao": "Um par de galochas verdes sujas de lama está sobre um balcão de madeira em uma cozinha. Uma mão toca uma das galochas.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma pessoa, pele clara, manga de moletom verde."
+          },
+          "objetos": [
+            "galochas",
+            "balcão de madeira"
+          ],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "Câmera se move ligeiramente para a direita e para cima.",
+          "ambiente": "Cozinha com armários brancos e balcão de madeira.",
+          "luz": "Luz natural brilhante vinda de uma janela.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "THESE BOOTS",
+          "fala": "These muddy old rain boots were headed for the trash",
+          "duracao": 1.9
+        },
+        {
+          "id": 2,
+          "inicio": 1.9,
+          "fim": 3,
+          "papel": "pessoa",
+          "descricao": "Uma mulher sorri para a câmera enquanto segura as galochas sujas ao lado do rosto. Ela está na mesma cozinha.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher jovem, cabelo castanho preso, sardas, moletom verde."
+          },
+          "objetos": [
+            "galochas"
+          ],
+          "enquadramento": "close",
+          "camera": "selfie",
+          "movimento": "Câmera estática.",
+          "ambiente": "Cozinha com armários brancos.",
+          "luz": "Luz natural brilhante.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "TRASH",
+          "fala": "until SnapTask showed me a $7 mission asking for a photo of that exact pair.",
+          "duracao": 1.1
+        },
+        {
+          "id": 3,
+          "inicio": 3,
+          "fim": 7.9,
+          "papel": "celular",
+          "descricao": "Uma mão segura um celular mostrando o aplicativo SnapTask. A tela exibe uma missão de $7 para tirar uma foto de galochas, com uma imagem de exemplo das galochas no balcão.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma pessoa, pele clara, manga de moletom verde."
+          },
+          "objetos": [
+            "celular",
+            "galochas (no fundo)"
+          ],
+          "enquadramento": "tela",
+          "camera": "traseira na mao",
+          "movimento": "Câmera estática.",
+          "ambiente": "Cozinha com balcão de madeira e armários brancos.",
+          "luz": "Luz natural brilhante.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "SNAPTASK MISSION EXACT PAIR",
+          "fala": "The app showed me the position and angle.",
+          "duracao": 4.9
+        },
+        {
+          "id": 4,
+          "inicio": 7.9,
+          "fim": 10.9,
+          "papel": "objeto",
+          "descricao": "As galochas sujas estão no balcão de madeira. Uma mão ajusta a posição de uma das galochas.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma pessoa, pele clara, manga de moletom verde."
+          },
+          "objetos": [
+            "galochas",
+            "balcão de madeira"
+          ],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "Câmera estática.",
+          "ambiente": "Cozinha com armários brancos e balcão de madeira.",
+          "luz": "Luz natural brilhante.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "POSITION ON",
+          "fala": "I placed the boots on the counter, took the photo and submitted it for review.",
+          "duracao": 3
+        },
+        {
+          "id": 5,
+          "inicio": 10.9,
+          "fim": 15.9,
+          "papel": "demonstracao",
+          "descricao": "Uma mão segura um celular. A tela mostra a interface da câmera, com as galochas no balcão como objeto a ser fotografado. Em seguida, a tela fica preta e depois mostra a mensagem 'submitting for review' e o valor '$7'.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma pessoa, pele clara, manga de moletom verde."
+          },
+          "objetos": [
+            "celular",
+            "galochas (no fundo)"
+          ],
+          "enquadramento": "tela",
+          "camera": "traseira na mao",
+          "movimento": "Câmera estática.",
+          "ambiente": "Cozinha com balcão de madeira e armários brancos.",
+          "luz": "Luz natural brilhante.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "THE PHOTO WAS $7",
+          "fala": "When it was approved, the $7 appeared in my balance.",
+          "duracao": 5
+        },
+        {
+          "id": 6,
+          "inicio": 15.9,
+          "fim": 18,
+          "papel": "resultado",
+          "descricao": "A mulher sorri para a câmera, segurando as galochas sujas. A tela do celular aparece sobreposta, mostrando a aprovação da missão e o saldo atualizado de $241.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher jovem, cabelo castanho preso, sardas, moletom verde."
+          },
+          "objetos": [
+            "galochas",
+            "celular"
+          ],
+          "enquadramento": "close",
+          "camera": "selfie",
+          "movimento": "Câmera estática.",
+          "ambiente": "Cozinha com armários brancos.",
+          "luz": "Luz natural brilhante.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "IN TAP",
+          "fala": "Tap learn more and see which item in your home is being requested right now.",
+          "duracao": 2.1
+        },
+        {
+          "id": 7,
+          "inicio": 18,
+          "fim": 20.375,
+          "papel": "encerramento",
+          "descricao": "A mulher sorri para a câmera, segurando as galochas sujas e o celular. A tela do celular mostra a aprovação da missão e o saldo atualizado.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher jovem, cabelo castanho preso, sardas, moletom verde."
+          },
+          "objetos": [
+            "galochas",
+            "celular"
+          ],
+          "enquadramento": "close",
+          "camera": "selfie",
+          "movimento": "Câmera estática.",
+          "ambiente": "Cozinha com armários brancos.",
+          "luz": "Luz natural brilhante.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "REQUESTED",
+          "fala": null,
+          "duracao": 2.38
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:22:43.085Z"
+    },
+    "SnapTask_Codex_C06_cabo.mp4": {
+      "arquivo": "SnapTask_Codex_C06_cabo.mp4",
+      "digital": "13216567-1794869572351",
+      "duracao": 19.17,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "O vídeo mostra como um cabo de carregador velho e desgastado, que seria jogado fora, pode ser usado para ganhar dinheiro com o aplicativo SnapTask. A usuária tira uma foto do cabo seguindo as instruções do aplicativo e recebe $6 pelo envio aprovado.",
+      "estrutura": "gancho → pessoa → celular → demonstracao → resultado → encerramento",
+      "idioma_fala": "inglês",
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 0.9,
+          "papel": "gancho",
+          "descricao": "Uma mão segura um cabo de carregador velho e desgastado sobre uma lixeira de cozinha.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de mulher, pele clara, unhas curtas."
+          },
+          "objetos": [
+            "cabo de carregador",
+            "lixeira"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "A mão move o cabo levemente.",
+          "ambiente": "Cozinha, bancada de granito, armários brancos.",
+          "luz": "Luz natural clara.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "THIS",
+          "fala": "This frayed old charging cable",
+          "duracao": 0.9
+        },
+        {
+          "id": 2,
+          "inicio": 0.9,
+          "fim": 3.9,
+          "papel": "pessoa",
+          "descricao": "Uma mulher sorridente segura o cabo de carregador velho e desgastado na frente do rosto, olhando para a câmera.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher, cabelo castanho escuro, pele clara, sardas, maquiagem leve, blusa clara. Idade aparente: 30-40 anos."
+          },
+          "objetos": [
+            "cabo de carregador"
+          ],
+          "enquadramento": "close",
+          "camera": "selfie",
+          "movimento": "A mulher sorri e pisca.",
+          "ambiente": "Cozinha/sala de jantar, com janela e plantas ao fundo.",
+          "luz": "Luz natural clara.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "CABLE THE",
+          "fala": "was headed for the trash until SnapTask",
+          "duracao": 3
+        },
+        {
+          "id": 3,
+          "inicio": 3.9,
+          "fim": 8.9,
+          "papel": "celular",
+          "descricao": "Uma mão segura um celular mostrando o aplicativo SnapTask. A tela exibe uma missão para fotografar um cabo de carregador, com uma recompensa de $6.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de mulher, pele clara, unhas curtas."
+          },
+          "objetos": [
+            "celular",
+            "cabo de carregador"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "A mão move o dedo para tocar na tela.",
+          "ambiente": "Mesa de madeira em uma cozinha/sala de jantar.",
+          "luz": "Luz natural clara.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "$6 FOR THE EXACT POSITION",
+          "fala": "showed me a $6 mission asking for a photo of that exact thing. The app showed me the position and angle.",
+          "duracao": 5
+        },
+        {
+          "id": 4,
+          "inicio": 8.9,
+          "fim": 12,
+          "papel": "demonstracao",
+          "descricao": "Uma mão posiciona o cabo de carregador velho sobre uma mesa de madeira, seguindo as instruções do aplicativo.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de mulher, pele clara, unhas curtas."
+          },
+          "objetos": [
+            "cabo de carregador"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "A mão posiciona o cabo na mesa.",
+          "ambiente": "Mesa de madeira em uma cozinha/sala de jantar.",
+          "luz": "Luz natural clara.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "I ON PHOTO",
+          "fala": "I placed the cable on the table, took the photo and submitted it for review.",
+          "duracao": 3.1
+        },
+        {
+          "id": 5,
+          "inicio": 12,
+          "fim": 15,
+          "papel": "demonstracao",
+          "descricao": "Uma mão segura um celular, mostrando a interface da câmera com o cabo de carregador posicionado na mesa. A mão simula tirar a foto e depois a tela muda para a aprovação da missão.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de mulher, pele clara, unhas curtas."
+          },
+          "objetos": [
+            "celular",
+            "cabo de carregador"
+          ],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "A mão simula clicar no botão de foto.",
+          "ambiente": "Mesa de madeira em uma cozinha/sala de jantar.",
+          "luz": "Luz natural clara.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "REVIEW APPROVED APPEARED",
+          "fala": "When it was approved, the $6 appeared in my balance.",
+          "duracao": 3
+        },
+        {
+          "id": 6,
+          "inicio": 15,
+          "fim": 19.166666666666668,
+          "papel": "encerramento",
+          "descricao": "Uma mulher sorridente segura o celular, que mostra a tela de missão aprovada do SnapTask, com o saldo atualizado de $240. Ela olha para a câmera e sorri.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher, cabelo castanho escuro, pele clara, sardas, maquiagem leve, blusa clara. Idade aparente: 30-40 anos."
+          },
+          "objetos": [
+            "celular"
+          ],
+          "enquadramento": "close",
+          "camera": "selfie",
+          "movimento": "A mulher sorri e move a cabeça levemente.",
+          "ambiente": "Cozinha/sala de jantar, com janela e plantas ao fundo.",
+          "luz": "Luz natural clara.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "$6 AND HOME RIGHT",
+          "fala": "Tap learn more and see which item in your home is being requested right now.",
+          "duracao": 4.17
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:15:26.652Z"
+    },
+    "SnapTask_Codex_C07_cinto.mp4": {
+      "arquivo": "SnapTask_Codex_C07_cinto.mp4",
+      "digital": "14153632-1794869575204",
+      "duracao": 17.67,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "O vídeo mostra como um cinto de couro velho, que seria jogado fora, pode render dinheiro através do aplicativo SnapTask. A usuária tira uma foto do cinto, envia para o aplicativo e recebe $5 após a aprovação da missão.",
+      "estrutura": "objeto → pessoa → celular → demonstração → resultado → encerramento",
+      "idioma_fala": "inglês",
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 1,
+          "papel": "gancho",
+          "descricao": "Uma mão segura um cinto de couro velho e desgastado sobre uma lixeira, prestes a jogá-lo fora.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma mulher, pele clara, com manga de blusa marrom."
+          },
+          "objetos": [
+            "cinto de couro",
+            "lixeira"
+          ],
+          "enquadramento": "close",
+          "camera": "fixa",
+          "movimento": "Mão segurando o cinto sobre a lixeira.",
+          "ambiente": "Cozinha, com bancada e armários brancos ao fundo.",
+          "luz": "Luz natural e artificial, ambiente bem iluminado.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "THIS",
+          "fala": "This",
+          "duracao": 1
+        },
+        {
+          "id": 2,
+          "inicio": 1,
+          "fim": 3.9,
+          "papel": "pessoa",
+          "descricao": "Uma mulher sorridente, com cabelo ruivo curto, segura o cinto de couro velho em frente ao rosto, olhando para a câmera.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher de meia-idade, cabelo ruivo curto, blusa de tricô marrom, sorrindo."
+          },
+          "objetos": [
+            "cinto de couro"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "Mulher segurando o cinto e sorrindo para a câmera.",
+          "ambiente": "Cozinha, com bancada e armários brancos ao fundo.",
+          "luz": "Luz natural e artificial, ambiente bem iluminado.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "BELT\nTRASH\nSNAPTASK",
+          "fala": "worn old leather belt was headed for the trash until SnapTask",
+          "duracao": 2.9
+        },
+        {
+          "id": 3,
+          "inicio": 3.9,
+          "fim": 6.9,
+          "papel": "celular",
+          "descricao": "Uma mão segura um iPhone mostrando o aplicativo SnapTask, que exibe uma missão de $5 para fotografar um cinto de couro.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma mulher, pele clara, com manga de blusa marrom."
+          },
+          "objetos": [
+            "iPhone",
+            "cinto de couro (no aplicativo e na bancada)"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "Mão segurando o celular, com o aplicativo em destaque.",
+          "ambiente": "Cozinha, com bancada de madeira e utensílios ao fundo.",
+          "luz": "Luz natural e artificial, ambiente bem iluminado.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "Estimated reward\n+$5\nEstimated time\n3 min\nBalance\n$234.00\nTake photo\nUpload from gallery\nASKING",
+          "fala": "showed me a $5 mission asking for a photo of that exact",
+          "duracao": 3
+        },
+        {
+          "id": 4,
+          "inicio": 6.9,
+          "fim": 10,
+          "papel": "demonstracao",
+          "descricao": "Uma mão segura o iPhone, usando a câmera para fotografar o cinto de couro que está sobre a bancada. A tela do celular mostra a interface da câmera.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma mulher, pele clara, com manga de blusa marrom."
+          },
+          "objetos": [
+            "iPhone",
+            "cinto de couro"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "Mão segurando o celular e tocando na tela para tirar a foto.",
+          "ambiente": "Cozinha, com bancada de madeira e utensílios ao fundo.",
+          "luz": "Luz natural e artificial, ambiente bem iluminado.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "PHOTO\nFOR",
+          "fala": "thing. Took the photo and submitted it for review.",
+          "duracao": 3.1
+        },
+        {
+          "id": 5,
+          "inicio": 10,
+          "fim": 14.5,
+          "papel": "resultado",
+          "descricao": "A tela do iPhone mostra a notificação de que a missão foi aprovada e $5 foram adicionados ao saldo. A mão segura o celular.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma mulher, pele clara, com manga de blusa marrom."
+          },
+          "objetos": [
+            "iPhone"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "Mão segurando o celular, com a tela mostrando o resultado da missão.",
+          "ambiente": "Cozinha, com bancada de madeira e utensílios ao fundo.",
+          "luz": "Luz natural e artificial, ambiente bem iluminado.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "Nice shot.\nMission approved.\nYou earned\n+$5.00\nNew balance\n$239.00\nContinue\nMORE",
+          "fala": "When it was approved, the $5 appeared in my balance. Tap learn more",
+          "duracao": 4.5
+        },
+        {
+          "id": 6,
+          "inicio": 14.5,
+          "fim": 17.666666666666668,
+          "papel": "encerramento",
+          "descricao": "A mulher sorridente segura o iPhone, mostrando a tela de missão aprovada, e olha para a câmera.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher de meia-idade, cabelo ruivo curto, blusa de tricô marrom, sorrindo."
+          },
+          "objetos": [
+            "iPhone"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "Mulher segurando o celular e sorrindo para a câmera.",
+          "ambiente": "Cozinha, com bancada e armários brancos ao fundo.",
+          "luz": "Luz natural e artificial, ambiente bem iluminado.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "ITEM\nNOW",
+          "fala": "and see which item in your home is being requested right now.",
+          "duracao": 3.17
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:15:48.369Z"
+    },
+    "SnapTask_Codex_C08_vaso.mp4": {
+      "arquivo": "SnapTask_Codex_C08_vaso.mp4",
+      "digital": "19097852-1794869578887",
+      "duracao": 21.25,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "Uma mulher demonstra como o aplicativo SnapTask a ajudou a ganhar dinheiro tirando uma foto de um vaso de flores que ela já tinha em casa. Ela mostra o processo de encontrar a tarefa, tirar a foto e receber o pagamento.",
+      "estrutura": "objeto → pessoa → celular → demonstração → resultado → encerramento",
+      "idioma_fala": "inglês",
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 1,
+          "papel": "gancho",
+          "descricao": "Uma mão segura um vaso de flores de barro quebrado ao lado de um celular mostrando o aplicativo SnapTask com uma imagem do mesmo vaso. O texto 'THIS' aparece na tela.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma mulher, com anel de casamento dourado."
+          },
+          "objetos": [
+            "vaso de flores",
+            "celular"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "A mão move o vaso de flores levemente.",
+          "ambiente": "Cozinha com bancada de granito e armários brancos.",
+          "luz": "Luz natural brilhante vinda de uma janela.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "THIS",
+          "fala": "This",
+          "duracao": 1
+        },
+        {
+          "id": 2,
+          "inicio": 1,
+          "fim": 3,
+          "papel": "pessoa",
+          "descricao": "Uma mulher sorridente segura o vaso de flores quebrado na frente de seu rosto. O texto 'FLOWER' e 'FOR' aparece na tela.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher de meia-idade, cabelos grisalhos presos em trança, camisa azul clara, sorrindo."
+          },
+          "objetos": [
+            "vaso de flores"
+          ],
+          "enquadramento": "close",
+          "camera": "selfie",
+          "movimento": "A mulher move o vaso de flores levemente.",
+          "ambiente": "Cozinha com bancada de granito e armários brancos.",
+          "luz": "Luz natural brilhante.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "FLOWER\nFOR",
+          "fala": "chipped old flower pot was headed for the trash until SnapTask showed me a $6 mission",
+          "duracao": 2
+        },
+        {
+          "id": 3,
+          "inicio": 3,
+          "fim": 7.9,
+          "papel": "celular",
+          "descricao": "Uma mão segura um celular mostrando o aplicativo SnapTask com uma missão de tirar uma foto de um vaso de flores. O vaso de flores está na bancada ao fundo. O texto 'SNAPTASK', 'ME', 'MISSION' e 'THING' aparece na tela.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma mulher, com anel de casamento dourado."
+          },
+          "objetos": [
+            "celular",
+            "vaso de flores"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "A mão desliza o dedo na tela do celular.",
+          "ambiente": "Cozinha com bancada de granito e armários brancos.",
+          "luz": "Luz natural brilhante.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "SNAPTASK\nME\nMISSION\nTHING",
+          "fala": "asking for a photo of that exact thing.",
+          "duracao": 4.9
+        },
+        {
+          "id": 4,
+          "inicio": 7.9,
+          "fim": 10.9,
+          "papel": "demonstracao",
+          "descricao": "A mão da mulher ajusta o vaso de flores na bancada. O texto 'APP', 'AND' e 'PLACED' aparece na tela.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma mulher, com anel de casamento dourado."
+          },
+          "objetos": [
+            "vaso de flores"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "A mão move o vaso de flores para posicioná-lo.",
+          "ambiente": "Cozinha com bancada de granito e armários brancos.",
+          "luz": "Luz natural brilhante.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "APP\nAND\nPLACED",
+          "fala": "The app showed me the position and angle. I placed the pot on the counter,",
+          "duracao": 3
+        },
+        {
+          "id": 5,
+          "inicio": 10.9,
+          "fim": 14.9,
+          "papel": "demonstracao",
+          "descricao": "A mão da mulher segura o celular e tira uma foto do vaso de flores na bancada. O texto 'COUNTER', 'PHOTO' e 'FOR' aparece na tela.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma mulher, com anel de casamento dourado."
+          },
+          "objetos": [
+            "celular",
+            "vaso de flores"
+          ],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "A mão segura o celular e toca na tela para tirar a foto.",
+          "ambiente": "Cozinha com bancada de granito e armários brancos.",
+          "luz": "Luz natural brilhante.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "COUNTER\nPHOTO\nFOR",
+          "fala": "took the photo and submitted it for review.",
+          "duracao": 4
+        },
+        {
+          "id": 6,
+          "inicio": 14.9,
+          "fim": 17.9,
+          "papel": "resultado",
+          "descricao": "A mão da mulher segura o celular mostrando a tela do aplicativo SnapTask com a mensagem de missão aprovada e o saldo atualizado. O texto 'WHEN' e 'THE' aparece na tela.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma mulher, com anel de casamento dourado."
+          },
+          "objetos": [
+            "celular"
+          ],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "A mão segura o celular firmemente.",
+          "ambiente": "Cozinha com bancada de granito e armários brancos.",
+          "luz": "Luz natural brilhante.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "WHEN\nTHE",
+          "fala": "When it was approved, the $6 appeared in my balance.",
+          "duracao": 3
+        },
+        {
+          "id": 7,
+          "inicio": 17.9,
+          "fim": 21.25,
+          "papel": "encerramento",
+          "descricao": "A mulher sorri e segura o celular mostrando a tela do aplicativo SnapTask com a missão aprovada e o saldo. O texto 'AND' e 'REQUESTED' aparece na tela.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher de meia-idade, cabelos grisalhos presos em trança, camisa azul clara, sorrindo."
+          },
+          "objetos": [
+            "celular"
+          ],
+          "enquadramento": "close",
+          "camera": "selfie",
+          "movimento": "A mulher sorri e olha para a câmera.",
+          "ambiente": "Cozinha com bancada de granito e armários brancos.",
+          "luz": "Luz natural brilhante.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "AND\nREQUESTED",
+          "fala": "Tap learn more and see which item in your home is being requested right now.",
+          "duracao": 3.35
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:23:00.902Z"
+    },
+    "SnapTask_Codex_C09_fone.mp4": {
+      "arquivo": "SnapTask_Codex_C09_fone.mp4",
+      "digital": "17774448-1794869582470",
+      "duracao": 22.92,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "O vídeo mostra como usar o aplicativo SnapTask para ganhar dinheiro tirando fotos de objetos em casa. A criadora de conteúdo encontra uma missão para fotografar fones de ouvido velhos, tira a foto seguindo as instruções do aplicativo e recebe o pagamento após a aprovação.",
+      "estrutura": "objeto → pessoa → celular → demonstração → resultado → encerramento",
+      "idioma_fala": "inglês",
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 2.6,
+          "papel": "objeto",
+          "descricao": "Uma mão segura um fone de ouvido preto e desgastado sobre uma mesa de madeira. A câmera foca no fone de ouvido, que está em primeiro plano.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma mulher, pele clara, com manga de blusa vinho."
+          },
+          "objetos": [
+            "fone de ouvido",
+            "mesa de madeira"
+          ],
+          "enquadramento": "close",
+          "camera": "fixa",
+          "movimento": "A mão move o fone de ouvido levemente, a câmera está estática.",
+          "ambiente": "Cozinha/sala de jantar, com armários brancos e plantas ao fundo.",
+          "luz": "Luz natural clara vinda de uma janela.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "SCUFFED",
+          "fala": null,
+          "duracao": 2.6
+        },
+        {
+          "id": 2,
+          "inicio": 2.6,
+          "fim": 4.8,
+          "papel": "pessoa",
+          "descricao": "A mulher sorri para a câmera enquanto segura o fone de ouvido desgastado na frente do rosto. Ela olha diretamente para a câmera.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher de pele clara, cabelo castanho escuro na altura dos ombros, vestindo uma blusa vinho. Idade aparente: 30-40 anos."
+          },
+          "objetos": [
+            "fone de ouvido"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "A mulher move o fone de ouvido para cima, revelando seu rosto. A câmera está estática.",
+          "ambiente": "Cozinha/sala de jantar, com armários brancos e plantas ao fundo.",
+          "luz": "Luz natural clara.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "HEADED",
+          "fala": "These scuffed old headphones were headed for the trash until",
+          "duracao": 2.2
+        },
+        {
+          "id": 3,
+          "inicio": 4.8,
+          "fim": 9.8,
+          "papel": "celular",
+          "descricao": "Uma mão segura um iPhone mostrando o aplicativo SnapTask. A tela exibe uma missão para fotografar fones de ouvido, com o valor de $6 e tempo estimado de 3 minutos. O fone de ouvido real está na mesa ao lado do celular.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma mulher, pele clara, com manga de blusa vinho."
+          },
+          "objetos": [
+            "celular",
+            "fone de ouvido",
+            "mesa de madeira"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "A mão segura o celular estático. A câmera está estática.",
+          "ambiente": "Cozinha/sala de jantar, com armários brancos e plantas ao fundo.",
+          "luz": "Luz natural clara.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "SNAPTASK MISSION ASKING FOR THE EXACT",
+          "fala": "SnapTask showed me a $6 mission asking for a photo of that exact pair.",
+          "duracao": 5
+        },
+        {
+          "id": 4,
+          "inicio": 9.8,
+          "fim": 12.8,
+          "papel": "demonstracao",
+          "descricao": "A mão da mulher ajusta o fone de ouvido na mesa, seguindo as instruções do aplicativo para a posição e ângulo corretos. O fone de ouvido está no centro da mesa.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma mulher, pele clara, com manga de blusa vinho."
+          },
+          "objetos": [
+            "fone de ouvido",
+            "mesa de madeira"
+          ],
+          "enquadramento": "close",
+          "camera": "fixa",
+          "movimento": "A mão move o fone de ouvido. A câmera está estática.",
+          "ambiente": "Cozinha/sala de jantar, com armários brancos e plantas ao fundo.",
+          "luz": "Luz natural clara.",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "THE POSITION AND ANGLE",
+          "fala": "The app showed me the position and angle.",
+          "duracao": 3
+        },
+        {
+          "id": 5,
+          "inicio": 12.8,
+          "fim": 18.7,
+          "papel": "demonstracao",
+          "descricao": "A mão da mulher segura o celular, mostrando a tela da câmera com o fone de ouvido enquadrado. Ela tira a foto, a tela fica preta rapidamente e depois mostra a foto tirada com a opção de submeter para revisão. Em seguida, a tela mostra a foto aprovada com o valor de $6.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma mulher, pele clara, com manga de blusa vinho."
+          },
+          "objetos": [
+            "celular",
+            "fone de ouvido",
+            "mesa de madeira"
+          ],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "A mão segura o celular estático. A câmera está estática.",
+          "ambiente": "Cozinha/sala de jantar, com armários brancos e plantas ao fundo.",
+          "luz": "Luz natural clara.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "TABLE PHOTO SUBMITTED FOR REVIEW APPROVED $6",
+          "fala": "I placed the headphones on the table, took the photo, and submitted it for review. When it was approved,",
+          "duracao": 5.9
+        },
+        {
+          "id": 6,
+          "inicio": 18.7,
+          "fim": 21,
+          "papel": "resultado",
+          "descricao": "A tela do celular mostra a mensagem 'Nice shot. Mission approved.' com o valor de +$6.00 adicionado ao saldo do usuário, que agora é $240.00. O fone de ouvido está na mesa ao lado do celular.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma mulher, pele clara, com manga de blusa vinho."
+          },
+          "objetos": [
+            "celular",
+            "fone de ouvido",
+            "mesa de madeira"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "A mão segura o celular estático. A câmera está estática.",
+          "ambiente": "Cozinha/sala de jantar, com armários brancos e plantas ao fundo.",
+          "luz": "Luz natural clara.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "BALANCE TAP LEARN MORE AND SEE WHICH",
+          "fala": "the $6 appeared in my balance. Tap learn more and see which",
+          "duracao": 2.3
+        },
+        {
+          "id": 7,
+          "inicio": 21,
+          "fim": 22.9,
+          "papel": "encerramento",
+          "descricao": "A mulher sorri para a câmera enquanto segura o celular, mostrando a tela do aplicativo SnapTask com a missão aprovada e o saldo atualizado. Ela olha diretamente para a câmera.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher de pele clara, cabelo castanho escuro na altura dos ombros, vestindo uma blusa vinho. Idade aparente: 30-40 anos."
+          },
+          "objetos": [
+            "celular"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "A mulher segura o celular e sorri. A câmera está estática.",
+          "ambiente": "Cozinha/sala de jantar, com armários brancos e plantas ao fundo.",
+          "luz": "Luz natural clara.",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "ITEM IN YOUR HOME IS BEING REQUESTED RIGHT NOW",
+          "fala": "item in your home is being requested right now.",
+          "duracao": 1.9
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:23:21.343Z"
+    },
+    "SnapTask_Codex_C10_chaleira.mp4": {
+      "arquivo": "SnapTask_Codex_C10_chaleira.mp4",
+      "digital": "16790979-1794869585678",
+      "duracao": 22.29,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "O vídeo mostra como uma chaleira velha e enferrujada, que seria jogada fora, pode render dinheiro através do aplicativo SnapTask. A usuária tira uma foto da chaleira seguindo as instruções do app e recebe $18 após a aprovação da missão.",
+      "estrutura": "gancho → pessoa → celular → objeto → celular → resultado → encerramento",
+      "idioma_fala": "inglês",
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 1.9,
+          "papel": "gancho",
+          "descricao": "Uma mão segura uma chaleira enferrujada sobre uma lixeira, prestes a descartá-la.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de mulher, pele clara, suéter de tricô bege."
+          },
+          "objetos": [
+            "chaleira",
+            "lixeira"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "mão move a chaleira",
+          "ambiente": "cozinha, balcão de granito, armários de madeira",
+          "luz": "iluminação ambiente clara",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "THIS RUSTY OLD KETTLE WAS HEADED FOR THE TRASH",
+          "fala": "This rusty old kettle was headed for the trash",
+          "duracao": 1.9
+        },
+        {
+          "id": 2,
+          "inicio": 1.9,
+          "fim": 3.6,
+          "papel": "pessoa",
+          "descricao": "A mulher sorri para a câmera enquanto segura a chaleira enferrujada, que estava prestes a ser jogada fora.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher de meia-idade, cabelos loiros cacheados, suéter de tricô bege, pele clara."
+          },
+          "objetos": [
+            "chaleira"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "mulher sorri e segura a chaleira",
+          "ambiente": "cozinha, balcão de granito, armários de madeira",
+          "luz": "iluminação ambiente clara",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "UNTIL SNAPTASK",
+          "fala": "until SnapTask",
+          "duracao": 1.7
+        },
+        {
+          "id": 3,
+          "inicio": 3.6,
+          "fim": 8.9,
+          "papel": "celular",
+          "descricao": "Uma mão segura um celular mostrando o aplicativo SnapTask com uma missão de $18 para fotografar uma chaleira em um balcão. A chaleira enferrujada está no balcão ao fundo.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de mulher, pele clara."
+          },
+          "objetos": [
+            "celular",
+            "chaleira"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "mão segura o celular",
+          "ambiente": "cozinha, balcão de granito, armários de madeira",
+          "luz": "iluminação ambiente clara",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "SHOWED ME AN $18 MISSION ASKING FOR A PHOTO OF THAT EXACT THING. THE APP",
+          "fala": "showed me an $18 mission asking for a photo of that exact thing. The app",
+          "duracao": 5.3
+        },
+        {
+          "id": 4,
+          "inicio": 8.9,
+          "fim": 12,
+          "papel": "objeto",
+          "descricao": "A mão da mulher posiciona a chaleira enferrujada no balcão da cozinha, seguindo as instruções do aplicativo.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de mulher, pele clara, suéter de tricô bege."
+          },
+          "objetos": [
+            "chaleira"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "mão posiciona a chaleira",
+          "ambiente": "cozinha, balcão de granito, armários de madeira",
+          "luz": "iluminação ambiente clara",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "SHOWED ME THE POSITION AND ANGLE. I PLACED THE KETTLE ON THE COUNTER",
+          "fala": "showed me the position and angle. I placed the kettle on the counter",
+          "duracao": 3.1
+        },
+        {
+          "id": 5,
+          "inicio": 12,
+          "fim": 15.3,
+          "papel": "celular",
+          "descricao": "Uma mão segura um celular, usando a câmera para fotografar a chaleira no balcão. Em seguida, a tela mostra o processo de submissão da foto para revisão.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de homem, pele clara."
+          },
+          "objetos": [
+            "celular",
+            "chaleira"
+          ],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "mão segura o celular e interage com a tela",
+          "ambiente": "cozinha, balcão de granito, armários de madeira",
+          "luz": "iluminação ambiente clara",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "TOOK THE PHOTO AND SUBMITTED IT FOR REVIEW. WHEN IT WAS",
+          "fala": "took the photo and submitted it for review. When it was",
+          "duracao": 3.3
+        },
+        {
+          "id": 6,
+          "inicio": 15.3,
+          "fim": 19.8,
+          "papel": "resultado",
+          "descricao": "A tela do celular mostra a aprovação da foto e o crédito de $18 adicionado ao saldo do usuário no aplicativo SnapTask.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de homem, pele clara."
+          },
+          "objetos": [
+            "celular"
+          ],
+          "enquadramento": "medio",
+          "camera": "traseira na mao",
+          "movimento": "mão segura o celular",
+          "ambiente": "cozinha, balcão de granito, armários de madeira",
+          "luz": "iluminação ambiente clara",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "APPROVED, THE $18 APPEARED IN MY BALANCE. TAP LEARN MORE",
+          "fala": "approved, the $18 appeared in my balance. Tap learn more",
+          "duracao": 4.5
+        },
+        {
+          "id": 7,
+          "inicio": 19.8,
+          "fim": 22.291666666666668,
+          "papel": "encerramento",
+          "descricao": "A mulher sorri para a câmera, segurando o celular que mostra a aprovação da missão e o saldo de $252 no aplicativo SnapTask.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher de meia-idade, cabelos loiros cacheados, suéter de tricô bege, pele clara."
+          },
+          "objetos": [
+            "celular"
+          ],
+          "enquadramento": "medio",
+          "camera": "selfie",
+          "movimento": "mulher sorri e segura o celular",
+          "ambiente": "cozinha, balcão de granito, armários de madeira",
+          "luz": "iluminação ambiente clara",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "AND SEE WHICH ITEM IN YOUR HOME IS BEING REQUESTED RIGHT NOW.",
+          "fala": "and see which item in your home is being requested right now.",
+          "duracao": 2.49
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:23:39.501Z"
+    },
+    "SnapTask_Extra_C11_bone.mp4": {
+      "arquivo": "SnapTask_Extra_C11_bone.mp4",
+      "digital": "17936834-1794869589252",
+      "duracao": 22.29,
+      "largura": 1080,
+      "altura": 1920,
+      "resumo": "O vídeo mostra como usar o aplicativo SnapTask para ganhar dinheiro tirando fotos de objetos comuns. A criadora de conteúdo demonstra o processo de encontrar uma missão, tirar a foto de um boné e receber o pagamento.",
+      "estrutura": "objeto → pessoa → celular → demonstração → resultado → encerramento",
+      "idioma_fala": "inglês",
+      "cenas": [
+        {
+          "id": 1,
+          "inicio": 0,
+          "fim": 1.9,
+          "papel": "objeto",
+          "descricao": "Uma mão joga um boné de beisebol azul desbotado e rasgado em uma lixeira de aço inoxidável. A lixeira está em uma cozinha com piso de madeira, armários brancos e bancadas de granito.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma mulher, pele clara, manga de moletom cinza."
+          },
+          "objetos": [
+            "boné de beisebol",
+            "lixeira de aço inoxidável"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "A mão joga o boné na lixeira.",
+          "ambiente": "Cozinha residencial",
+          "luz": "Luz natural brilhante",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "THIS WORN OLD BASEBALL CAP WAS HEADED FOR THE TRASH",
+          "fala": "This worn old baseball cap was headed for the trash",
+          "duracao": 1.9
+        },
+        {
+          "id": 2,
+          "inicio": 1.9,
+          "fim": 3.8,
+          "papel": "pessoa",
+          "descricao": "Uma mulher sorridente, segurando o boné de beisebol azul desbotado e rasgado, olha para a câmera. Ela está em uma cozinha com armários brancos e bancadas de granito.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher de pele clara, cabelo castanho claro, olhos azuis, vestindo um moletom cinza, na faixa dos 30 anos."
+          },
+          "objetos": [
+            "boné de beisebol"
+          ],
+          "enquadramento": "close",
+          "camera": "selfie",
+          "movimento": "A mulher sorri e olha para a câmera.",
+          "ambiente": "Cozinha residencial",
+          "luz": "Luz natural brilhante",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "UNTIL SNAPTASK SHOWED ME AN $8 MISSION",
+          "fala": "until SnapTask showed me an $8 mission",
+          "duracao": 1.9
+        },
+        {
+          "id": 3,
+          "inicio": 3.8,
+          "fim": 8.7,
+          "papel": "celular",
+          "descricao": "Uma mão segura um iPhone que exibe o aplicativo SnapTask. A tela mostra uma missão para tirar uma foto de um boné de beisebol em uma bancada de cozinha, com uma recompensa de $8. O boné real está na bancada ao lado do telefone.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma mulher, pele clara, manga de moletom cinza."
+          },
+          "objetos": [
+            "iPhone",
+            "boné de beisebol"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "A mão segura o telefone, que exibe o aplicativo.",
+          "ambiente": "Cozinha residencial",
+          "luz": "Luz natural brilhante",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "ASKING FOR A PHOTO OF THAT EXACT THING. THE APP SHOWED ME THE POSITION AND ANGLE.",
+          "fala": "asking for a photo of that exact thing. The app showed me the position and angle.",
+          "duracao": 4.9
+        },
+        {
+          "id": 4,
+          "inicio": 8.7,
+          "fim": 11.7,
+          "papel": "demonstracao",
+          "descricao": "Uma mão ajusta a posição do boné de beisebol azul desbotado e rasgado em uma bancada de granito, seguindo as instruções do aplicativo. A cozinha ao fundo tem armários de madeira e eletrodomésticos de aço inoxidável.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma mulher, pele clara, manga de moletom cinza."
+          },
+          "objetos": [
+            "boné de beisebol"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "A mão move o boné para a posição correta.",
+          "ambiente": "Cozinha residencial",
+          "luz": "Luz natural brilhante",
+          "tem_tela_de_celular": false,
+          "texto_na_tela": "I PLACED THE CAP ON THE COUNTER, TOOK THE PHOTO AND SUBMITTED IT FOR REVIEW.",
+          "fala": "I placed the cap on the counter, took the photo and submitted it for review.",
+          "duracao": 3
+        },
+        {
+          "id": 5,
+          "inicio": 11.7,
+          "fim": 15,
+          "papel": "demonstracao",
+          "descricao": "Uma mão segura um iPhone, que está na tela da câmera, focando no boné de beisebol azul desbotado e rasgado na bancada. A mão toca o botão do obturador para tirar a foto e a tela muda para 'Submitting for review...'.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mão de uma mulher, pele clara, manga de moletom cinza."
+          },
+          "objetos": [
+            "iPhone",
+            "boné de beisebol"
+          ],
+          "enquadramento": "medio",
+          "camera": "fixa",
+          "movimento": "A mão tira a foto e a tela muda.",
+          "ambiente": "Cozinha residencial",
+          "luz": "Luz natural brilhante",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "WHEN IT WAS APPROVED, THE $8 APPEARED IN MY BALANCE.",
+          "fala": "When it was approved, the $8 appeared in my balance.",
+          "duracao": 3.3
+        },
+        {
+          "id": 6,
+          "inicio": 15,
+          "fim": 18.9,
+          "papel": "resultado",
+          "descricao": "Uma mulher segura um iPhone que exibe a tela de aprovação da missão no aplicativo SnapTask, mostrando um ganho de $8. Ela está em uma cozinha com armários de madeira ao fundo.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher de pele clara, cabelo castanho claro, olhos azuis, vestindo um moletom cinza, na faixa dos 30 anos."
+          },
+          "objetos": [
+            "iPhone"
+          ],
+          "enquadramento": "close",
+          "camera": "selfie",
+          "movimento": "A mulher segura o telefone e olha para a câmera.",
+          "ambiente": "Cozinha residencial",
+          "luz": "Luz natural brilhante",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": "TAP LEARN MORE AND SEE WHICH ITEM IN YOUR HOME IS BEING REQUESTED RIGHT NOW.",
+          "fala": "Tap learn more and see which item in your home is being requested right now.",
+          "duracao": 3.9
+        },
+        {
+          "id": 7,
+          "inicio": 18.9,
+          "fim": 22.291666666666668,
+          "papel": "encerramento",
+          "descricao": "A mulher sorri para a câmera enquanto segura o iPhone, que ainda exibe a tela de aprovação da missão no aplicativo SnapTask. Ela está em uma cozinha com armários de madeira ao fundo.",
+          "pessoa": {
+            "presente": true,
+            "descricao": "Mulher de pele clara, cabelo castanho claro, olhos azuis, vestindo um moletom cinza, na faixa dos 30 anos."
+          },
+          "objetos": [
+            "iPhone"
+          ],
+          "enquadramento": "close",
+          "camera": "selfie",
+          "movimento": "A mulher sorri para a câmera.",
+          "ambiente": "Cozinha residencial",
+          "luz": "Luz natural brilhante",
+          "tem_tela_de_celular": true,
+          "texto_na_tela": null,
+          "fala": null,
+          "duracao": 3.39
+        }
+      ],
+      "catalogadoEm": "2026-11-16T23:23:56.607Z"
+    }
+  }
+}

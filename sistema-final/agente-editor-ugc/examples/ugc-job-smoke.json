@@ -1,0 +1,20 @@
+{
+  "name": "teste-regressao-editor",
+  "output": "../output/ugc-editor-smoke.mp4",
+  "qaFrames": 8,
+  "captions": false,
+  "scenes": [
+    {
+      "kind": "phone",
+      "image": "assets/exemplo-app-financeiro.png",
+      "preset": "../templates/phone-smoke.json",
+      "notification": "../templates/notificacao-smoke.json",
+      "zoom": "../templates/zoom-smoke.json"
+    },
+    {
+      "kind": "motion",
+      "image": "assets/exemplo-app-financeiro.png",
+      "preset": "../templates/motion-smoke.json"
+    }
+  ]
+}

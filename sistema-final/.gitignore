@@ -1,0 +1,8 @@
+node_modules/
+.env
+dados/
+tools/acabamento
+tools/montagem
+tools/duracao
+tools/cortar
+tools/proxy

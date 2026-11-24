@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Image-to-Video · Gravei</title>
+  <link rel="stylesheet" href="/app.css?v=8">
+  <link rel="stylesheet" href="/reference.css?v=1">
+  <link rel="stylesheet" href="/image.css?v=1">
+</head>
+<body>
+  <header class="topo">
+    <div class="marca"><span class="rec"></span><strong>Gravei</strong><span class="slogan">Image-to-Video</span></div>
+    <a class="botao-sec" href="/">← Voltar ao Gravei</a>
+  </header>
+  <main class="ref-main">
+    <div class="ref-intro">
+      <span class="tag">FAL.AI · GEMINI OMNI FLASH 1.2</span>
+      <h1>Transforme sua imagem em vídeo</h1>
+      <p class="ajuda">Envie uma foto, escreva o que deve acontecer e gere o vídeo diretamente. Sem criar imagens intermediárias ou preencher roteiro.</p>
+    </div>
+    <section class="cartao">
+      <div class="passo"><span class="num">1</span><h2>Imagem inicial</h2></div>
+      <p class="ajuda">JPG, PNG ou WEBP · até 12 MB. A imagem será o primeiro quadro do vídeo.</p>
+      <div class="i2v-image-box" id="i2v-preview" hidden></div>
+      <input id="i2v-input" type="file" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp" hidden>
+      <button id="i2v-add" type="button" class="botao-sec">+ Enviar imagem</button>
+      <p class="ajuda" id="i2v-upload-status" aria-live="polite"></p>
+    </section>
+    <section class="cartao">
+      <div class="passo"><span class="num">2</span><h2>Prompt</h2></div>
+      <label>Descreva o movimento e a cena
+        <textarea id="i2v-prompt" rows="6" placeholder="Ex.: Anime esta imagem em um vídeo realista. A câmera avança devagar, o cabelo se move suavemente com o vento, a luz permanece natural. Preserve a aparência e a composição da imagem."></textarea>
+      </label>
+      <label>Nome do projeto (opcional)<input id="i2v-title" maxlength="80" placeholder="Ex.: Café em movimento"></label>
+    </section>
+    <section class="cartao">
+      <div class="passo"><span class="num">3</span><h2>Gerar vídeo</h2></div>
+      <div class="grade2">
+        <label>Resolução
+          <select id="i2v-quality">
+            <option value="360p" selected>360p · econômico</option>
+            <option value="720p">720p</option>
+            <option value="1080p">1080p</option>
+            <option value="4k">4K</option>
+          </select>
+        </label>
+        <label>Duração
+          <select id="i2v-duration">
+            <option value="3">3 segundos</option><option value="4">4 segundos</option>
+            <option value="5" selected>5 segundos</option><option value="6">6 segundos</option>
+            <option value="7">7 segundos</option><option value="8">8 segundos</option>
+            <option value="9">9 segundos</option><option value="10">10 segundos</option>
+            <option value="11">11 segundos</option><option value="12">12 segundos</option>
+            <option value="13">13 segundos</option><option value="14">14 segundos</option>
+            <option value="15">15 segundos</option>
+          </select>
+        </label>
+        <label>Formato
+          <select id="i2v-format">
+            <option value="9:16">Vertical · 9:16</option>
+            <option value="16:9">Horizontal · 16:9</option>
+          </select>
+        </label>
+      </div>
+      <label class="check"><input type="checkbox" id="i2v-test"> Modo teste (simulação gratuita, sem vídeo real)</label>
+      <div id="i2v-estimate" class="ref-estimate">Carregando custo…</div>
+      <p class="ajuda">Custo estimado da geração de vídeo; tokens de entrada e processamento podem ser cobrados à parte pela fal.ai. Geração real exige confirmação.</p>
+      <button id="i2v-generate" type="button" class="botao-pri largo" disabled>Gerar vídeo</button>
+      <p id="i2v-error" class="risco erro" hidden role="alert"></p>
+    </section>
+    <section id="i2v-result" class="cartao" hidden aria-live="polite"></section>
+  </main>
+  <script src="/image.js?v=1"></script>
+</body>
+</html>

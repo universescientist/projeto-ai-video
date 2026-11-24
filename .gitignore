@@ -1,0 +1,69 @@
+# Projeto AI Video — arquivos sensíveis e saídas geradas
+# Chaves/tokens locais, incluindo qualquer .env em subprojetos
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+**/.DS_Store
+**/Thumbs.db
+**/.AppleDouble/
+**/.idea/
+**/.vscode/
+**/.cache/
+**/.turbo/
+**/node_modules/
+**/vendor/
+**/dist/
+**/build/
+**/coverage/
+**/tmp/
+**/temp/
+**/results/
+**/output/
+**/dados/
+**/.next/
+**/__pycache__/
+**/*.pyc
+**/*.log
+**/*.pid
+**/*.swp
+**/*.swo
+# Segredos, certificados e credenciais
+**/*.pem
+**/*.key
+**/*.p8
+**/*.p12
+**/*.pfx
+**/credentials.json
+**/service-account*.json
+**/token.json
+**/.npmrc
+# Renders, capturas e áudios (assets fonte estáticos pequenos permanecem)
+**/*.mp4
+**/*.mov
+**/*.m4v
+**/*.mkv
+**/*.avi
+**/*.webm
+**/*.wav
+**/*.mp3
+**/*.m4a
+**/*.aac
+**/*.flac
+**/*.aiff
+**/*.zip
+# Executáveis gerados localmente a partir do Swift
+**/bin/
+sistema-final/tools/acabamento
+sistema-final/tools/montagem
+sistema-final/tools/duracao
+sistema-final/tools/cortar
+sistema-final/tools/proxy
+video-api-benchmark/tools/acabamento
+video-api-benchmark/tools/montagem
+# Arquivos locais de apoio
+**/*.bak
+**/*.tmp
+**/*.cache

@@ -1,0 +1,6 @@
+{
+  "voiceGain": 1.05,
+  "voiceOffset": 0.12,
+  "ambientGain": 0.35,
+  "ambientTailGain": 0.8
+}

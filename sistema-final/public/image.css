@@ -1,0 +1,6 @@
+.i2v-image-box { margin: 12px 0; max-width: 520px; border: 1px solid var(--borda); border-radius: 12px; overflow: hidden; background: var(--bg); }
+.i2v-image-box img { display:block; width:100%; max-height: 420px; object-fit: contain; background:#111; }
+.i2v-image-box .i2v-img-meta { padding: 9px 12px; color: var(--suave); font-size: 13px; overflow-wrap:anywhere; }
+.i2v-image-box button { margin: 0 12px 12px; }
+.i2v-result-video { display: block; width: min(100%, 480px); max-height: 75vh; margin: 12px auto; border-radius: 12px; background: #000; }
+.i2v-results-actions { display: flex; gap: 10px; flex-wrap:wrap; }
